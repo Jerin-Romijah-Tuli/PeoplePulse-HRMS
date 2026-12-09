@@ -1,0 +1,877 @@
+goal_id,employee_id,review_cycle,kra,kpi,unit,target,actual,completion_pct,goal_statement,due_date,status
+G-0001,EMP-001,2026,Delivery,Sprint stories delivered,%,90,54.0,60,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0002,EMP-001,2026,Quality,Peer-reviewed PRs merged,count,20,10.0,50,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0003,EMP-002,2026,HR operations,HR requests closed within SLA,%,95,63.6,67,Achieve 95% on 'HR requests closed within SLA' by 31 Dec 2026,2026-12-31,At Risk
+G-0004,EMP-002,2026,Talent,Roles closed within target time,%,80,64.0,80,Achieve 80% on 'Roles closed within target time' by 31 Dec 2026,2026-12-31,On Track
+G-0005,EMP-003,2026,Delivery,Sprint stories delivered,%,90,45.9,51,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0006,EMP-003,2026,Quality,Peer-reviewed PRs merged,count,20,12.4,62,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0007,EMP-004,2026,Delivery,Sprint stories delivered,%,90,91.8,102,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,Completed
+G-0008,EMP-004,2026,Quality,Peer-reviewed PRs merged,count,20,13.2,66,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0009,EMP-005,2026,Delivery,Sprint stories delivered,%,90,69.3,77,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0010,EMP-005,2026,Quality,Peer-reviewed PRs merged,count,20,21.2,106,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,Completed
+G-0011,EMP-006,2026,Operations,Service requests closed within SLA,%,92,89.2,97,Achieve 92% on 'Service requests closed within SLA' by 31 Dec 2026,2026-12-31,On Track
+G-0012,EMP-006,2026,Vendor mgmt,Vendor reviews completed,count,4,3.5,88,Achieve 4 count on 'Vendor reviews completed' by 31 Dec 2026,2026-12-31,On Track
+G-0013,EMP-008,2026,Delivery,Sprint stories delivered,%,90,57.6,64,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0014,EMP-008,2026,Quality,Peer-reviewed PRs merged,count,20,14.2,71,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0015,EMP-009,2026,Design delivery,Design tasks approved first time,%,80,48.8,61,Achieve 80% on 'Design tasks approved first time' by 31 Dec 2026,2026-12-31,At Risk
+G-0016,EMP-009,2026,User research,Research sessions run,count,6,2.0,34,Achieve 6 count on 'Research sessions run' by 31 Dec 2026,2026-12-31,At Risk
+G-0017,EMP-010,2026,Delivery,Sprint stories delivered,%,90,35.1,39,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0018,EMP-010,2026,Quality,Peer-reviewed PRs merged,count,20,6.4,32,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0019,EMP-011,2026,Delivery,Sprint stories delivered,%,90,58.5,65,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0020,EMP-011,2026,Quality,Peer-reviewed PRs merged,count,20,9.4,47,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0021,EMP-013,2026,HR operations,HR requests closed within SLA,%,95,82.7,87,Achieve 95% on 'HR requests closed within SLA' by 31 Dec 2026,2026-12-31,On Track
+G-0022,EMP-013,2026,Talent,Roles closed within target time,%,80,65.6,82,Achieve 80% on 'Roles closed within target time' by 31 Dec 2026,2026-12-31,On Track
+G-0023,EMP-014,2026,Delivery,Sprint stories delivered,%,90,72.0,80,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0024,EMP-014,2026,Quality,Peer-reviewed PRs merged,count,20,12.2,61,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0025,EMP-015,2026,Pipeline,Qualified leads generated,count,40,30.0,75,Achieve 40 count on 'Qualified leads generated' by 31 Dec 2026,2026-12-31,On Track
+G-0026,EMP-015,2026,Campaigns,Campaigns delivered on time,%,90,45.9,51,Achieve 90% on 'Campaigns delivered on time' by 31 Dec 2026,2026-12-31,At Risk
+G-0027,EMP-016,2026,Responsiveness,Tickets resolved within SLA,%,92,81.9,89,Achieve 92% on 'Tickets resolved within SLA' by 31 Dec 2026,2026-12-31,On Track
+G-0028,EMP-016,2026,Satisfaction,CSAT score,%,88,64.2,73,Achieve 88% on 'CSAT score' by 31 Dec 2026,2026-12-31,On Track
+G-0029,EMP-017,2026,Responsiveness,Tickets resolved within SLA,%,92,70.8,77,Achieve 92% on 'Tickets resolved within SLA' by 31 Dec 2026,2026-12-31,On Track
+G-0030,EMP-017,2026,Satisfaction,CSAT score,%,88,95.9,109,Achieve 88% on 'CSAT score' by 31 Dec 2026,2026-12-31,Completed
+G-0031,EMP-018,2026,Delivery,Sprint stories delivered,%,90,80.1,89,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0032,EMP-018,2026,Quality,Peer-reviewed PRs merged,count,20,15.2,76,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0033,EMP-020,2026,Delivery,Sprint stories delivered,%,90,99.0,110,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,Completed
+G-0034,EMP-020,2026,Quality,Peer-reviewed PRs merged,count,20,13.8,69,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0035,EMP-022,2026,Reliability,Deployments without rollback,%,95,92.2,97,Achieve 95% on 'Deployments without rollback' by 31 Dec 2026,2026-12-31,On Track
+G-0036,EMP-022,2026,Automation,Manual tasks automated,count,5,3.2,65,Achieve 5 count on 'Manual tasks automated' by 31 Dec 2026,2026-12-31,At Risk
+G-0037,EMP-023,2026,Delivery,Sprint stories delivered,%,90,60.3,67,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0038,EMP-023,2026,Quality,Peer-reviewed PRs merged,count,20,10.6,53,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0039,EMP-026,2026,Responsiveness,Tickets resolved within SLA,%,92,72.7,79,Achieve 92% on 'Tickets resolved within SLA' by 31 Dec 2026,2026-12-31,On Track
+G-0040,EMP-026,2026,Satisfaction,CSAT score,%,88,66.9,76,Achieve 88% on 'CSAT score' by 31 Dec 2026,2026-12-31,On Track
+G-0041,EMP-027,2026,Delivery,Sprint stories delivered,%,90,69.3,77,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0042,EMP-027,2026,Quality,Peer-reviewed PRs merged,count,20,18.8,94,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0043,EMP-028,2026,Delivery,Sprint stories delivered,%,90,52.2,58,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0044,EMP-028,2026,Quality,Peer-reviewed PRs merged,count,20,13.6,68,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0045,EMP-029,2026,Delivery,Sprint stories delivered,%,90,73.8,82,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0046,EMP-029,2026,Quality,Peer-reviewed PRs merged,count,20,11.0,55,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0047,EMP-030,2026,Delivery,Sprint stories delivered,%,90,60.3,67,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0048,EMP-030,2026,Quality,Peer-reviewed PRs merged,count,20,15.2,76,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0049,EMP-031,2026,Responsiveness,Tickets resolved within SLA,%,92,73.6,80,Achieve 92% on 'Tickets resolved within SLA' by 31 Dec 2026,2026-12-31,On Track
+G-0050,EMP-031,2026,Satisfaction,CSAT score,%,88,79.2,90,Achieve 88% on 'CSAT score' by 31 Dec 2026,2026-12-31,On Track
+G-0051,EMP-032,2026,Delivery,Sprint stories delivered,%,90,79.2,88,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0052,EMP-032,2026,Quality,Peer-reviewed PRs merged,count,20,17.4,87,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0053,EMP-033,2026,Pipeline,Qualified leads generated,count,40,32.8,82,Achieve 40 count on 'Qualified leads generated' by 31 Dec 2026,2026-12-31,On Track
+G-0054,EMP-033,2026,Campaigns,Campaigns delivered on time,%,90,86.4,96,Achieve 90% on 'Campaigns delivered on time' by 31 Dec 2026,2026-12-31,On Track
+G-0055,EMP-034,2026,Quality assurance,Test cases executed,count,150,135.0,90,Achieve 150 count on 'Test cases executed' by 31 Dec 2026,2026-12-31,On Track
+G-0056,EMP-034,2026,Defect prevention,Escaped-defect reduction,%,15,13.5,90,Achieve 15% on 'Escaped-defect reduction' by 31 Dec 2026,2026-12-31,On Track
+G-0057,EMP-035,2026,HR operations,HR requests closed within SLA,%,95,52.2,55,Achieve 95% on 'HR requests closed within SLA' by 31 Dec 2026,2026-12-31,At Risk
+G-0058,EMP-035,2026,Talent,Roles closed within target time,%,80,50.4,63,Achieve 80% on 'Roles closed within target time' by 31 Dec 2026,2026-12-31,At Risk
+G-0059,EMP-036,2026,Responsiveness,Tickets resolved within SLA,%,92,80.0,87,Achieve 92% on 'Tickets resolved within SLA' by 31 Dec 2026,2026-12-31,On Track
+G-0060,EMP-036,2026,Satisfaction,CSAT score,%,88,73.9,84,Achieve 88% on 'CSAT score' by 31 Dec 2026,2026-12-31,On Track
+G-0061,EMP-038,2026,Delivery,Sprint stories delivered,%,90,68.4,76,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0062,EMP-038,2026,Quality,Peer-reviewed PRs merged,count,20,6.8,34,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0063,EMP-039,2026,Delivery,Sprint stories delivered,%,90,65.7,73,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0064,EMP-039,2026,Quality,Peer-reviewed PRs merged,count,20,13.4,67,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0065,EMP-040,2026,Reliability,Deployments without rollback,%,95,72.2,76,Achieve 95% on 'Deployments without rollback' by 31 Dec 2026,2026-12-31,On Track
+G-0066,EMP-040,2026,Automation,Manual tasks automated,count,5,2.8,56,Achieve 5 count on 'Manual tasks automated' by 31 Dec 2026,2026-12-31,At Risk
+G-0067,EMP-041,2026,Delivery,Sprint stories delivered,%,90,42.3,47,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0068,EMP-041,2026,Quality,Peer-reviewed PRs merged,count,20,10.6,53,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0069,EMP-043,2026,Delivery,Sprint stories delivered,%,90,45.0,50,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0070,EMP-043,2026,Quality,Peer-reviewed PRs merged,count,20,10.6,53,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0071,EMP-044,2026,Reliability,Deployments without rollback,%,95,77.9,82,Achieve 95% on 'Deployments without rollback' by 31 Dec 2026,2026-12-31,On Track
+G-0072,EMP-044,2026,Automation,Manual tasks automated,count,5,3.8,75,Achieve 5 count on 'Manual tasks automated' by 31 Dec 2026,2026-12-31,On Track
+G-0073,EMP-045,2026,Delivery,Sprint stories delivered,%,90,49.5,55,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0074,EMP-045,2026,Quality,Peer-reviewed PRs merged,count,20,9.6,48,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0075,EMP-046,2026,Quality assurance,Test cases executed,count,150,88.5,59,Achieve 150 count on 'Test cases executed' by 31 Dec 2026,2026-12-31,At Risk
+G-0076,EMP-046,2026,Defect prevention,Escaped-defect reduction,%,15,10.9,73,Achieve 15% on 'Escaped-defect reduction' by 31 Dec 2026,2026-12-31,On Track
+G-0077,EMP-047,2026,Delivery,Sprint stories delivered,%,90,61.2,68,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0078,EMP-047,2026,Quality,Peer-reviewed PRs merged,count,20,9.4,47,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0079,EMP-048,2026,Delivery,Sprint stories delivered,%,90,81.9,91,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0080,EMP-048,2026,Quality,Peer-reviewed PRs merged,count,20,18.2,91,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0081,EMP-049,2026,Pipeline,Qualified leads generated,count,40,38.0,95,Achieve 40 count on 'Qualified leads generated' by 31 Dec 2026,2026-12-31,On Track
+G-0082,EMP-049,2026,Campaigns,Campaigns delivered on time,%,90,78.3,87,Achieve 90% on 'Campaigns delivered on time' by 31 Dec 2026,2026-12-31,On Track
+G-0083,EMP-050,2026,Delivery,Sprint stories delivered,%,90,99.0,110,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,Completed
+G-0084,EMP-050,2026,Quality,Peer-reviewed PRs merged,count,20,22.0,110,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,Completed
+G-0085,EMP-051,2026,Requirements,Requirement documents signed off,count,8,6.7,84,Achieve 8 count on 'Requirement documents signed off' by 31 Dec 2026,2026-12-31,On Track
+G-0086,EMP-051,2026,Stakeholder mgmt,Stakeholder satisfaction,%,85,63.8,75,Achieve 85% on 'Stakeholder satisfaction' by 31 Dec 2026,2026-12-31,On Track
+G-0087,EMP-052,2026,Quality assurance,Test cases executed,count,150,108.0,72,Achieve 150 count on 'Test cases executed' by 31 Dec 2026,2026-12-31,On Track
+G-0088,EMP-052,2026,Defect prevention,Escaped-defect reduction,%,15,16.5,110,Achieve 15% on 'Escaped-defect reduction' by 31 Dec 2026,2026-12-31,Completed
+G-0089,EMP-053,2026,Quality assurance,Test cases executed,count,150,142.5,95,Achieve 150 count on 'Test cases executed' by 31 Dec 2026,2026-12-31,On Track
+G-0090,EMP-053,2026,Defect prevention,Escaped-defect reduction,%,15,9.3,62,Achieve 15% on 'Escaped-defect reduction' by 31 Dec 2026,2026-12-31,At Risk
+G-0091,EMP-054,2026,Responsiveness,Tickets resolved within SLA,%,92,77.3,84,Achieve 92% on 'Tickets resolved within SLA' by 31 Dec 2026,2026-12-31,On Track
+G-0092,EMP-054,2026,Satisfaction,CSAT score,%,88,78.3,89,Achieve 88% on 'CSAT score' by 31 Dec 2026,2026-12-31,On Track
+G-0093,EMP-055,2026,Quality assurance,Test cases executed,count,150,88.5,59,Achieve 150 count on 'Test cases executed' by 31 Dec 2026,2026-12-31,At Risk
+G-0094,EMP-055,2026,Defect prevention,Escaped-defect reduction,%,15,4.3,29,Achieve 15% on 'Escaped-defect reduction' by 31 Dec 2026,2026-12-31,At Risk
+G-0095,EMP-056,2026,Pipeline,Qualified leads generated,count,40,13.6,34,Achieve 40 count on 'Qualified leads generated' by 31 Dec 2026,2026-12-31,At Risk
+G-0096,EMP-056,2026,Campaigns,Campaigns delivered on time,%,90,75.6,84,Achieve 90% on 'Campaigns delivered on time' by 31 Dec 2026,2026-12-31,On Track
+G-0097,EMP-057,2026,Delivery,Sprint stories delivered,%,90,90.9,101,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,Completed
+G-0098,EMP-057,2026,Quality,Peer-reviewed PRs merged,count,20,20.6,103,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,Completed
+G-0099,EMP-058,2026,Reliability,Deployments without rollback,%,95,49.4,52,Achieve 95% on 'Deployments without rollback' by 31 Dec 2026,2026-12-31,At Risk
+G-0100,EMP-058,2026,Automation,Manual tasks automated,count,5,3.0,60,Achieve 5 count on 'Manual tasks automated' by 31 Dec 2026,2026-12-31,At Risk
+G-0101,EMP-059,2026,Delivery,Sprint stories delivered,%,90,57.6,64,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0102,EMP-059,2026,Quality,Peer-reviewed PRs merged,count,20,14.4,72,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0103,EMP-060,2026,Delivery,Sprint stories delivered,%,90,79.2,88,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0104,EMP-060,2026,Quality,Peer-reviewed PRs merged,count,20,11.8,59,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0105,EMP-061,2026,Reliability,Deployments without rollback,%,95,72.2,76,Achieve 95% on 'Deployments without rollback' by 31 Dec 2026,2026-12-31,On Track
+G-0106,EMP-061,2026,Automation,Manual tasks automated,count,5,3.8,75,Achieve 5 count on 'Manual tasks automated' by 31 Dec 2026,2026-12-31,On Track
+G-0107,EMP-062,2026,Reliability,Deployments without rollback,%,95,68.4,72,Achieve 95% on 'Deployments without rollback' by 31 Dec 2026,2026-12-31,On Track
+G-0108,EMP-062,2026,Automation,Manual tasks automated,count,5,3.5,69,Achieve 5 count on 'Manual tasks automated' by 31 Dec 2026,2026-12-31,At Risk
+G-0109,EMP-063,2026,Requirements,Requirement documents signed off,count,8,5.0,63,Achieve 8 count on 'Requirement documents signed off' by 31 Dec 2026,2026-12-31,At Risk
+G-0110,EMP-063,2026,Stakeholder mgmt,Stakeholder satisfaction,%,85,45.0,53,Achieve 85% on 'Stakeholder satisfaction' by 31 Dec 2026,2026-12-31,At Risk
+G-0111,EMP-064,2026,HR operations,HR requests closed within SLA,%,95,78.8,83,Achieve 95% on 'HR requests closed within SLA' by 31 Dec 2026,2026-12-31,On Track
+G-0112,EMP-064,2026,Talent,Roles closed within target time,%,80,62.4,78,Achieve 80% on 'Roles closed within target time' by 31 Dec 2026,2026-12-31,On Track
+G-0113,EMP-065,2026,Quality assurance,Test cases executed,count,150,87.0,58,Achieve 150 count on 'Test cases executed' by 31 Dec 2026,2026-12-31,At Risk
+G-0114,EMP-065,2026,Defect prevention,Escaped-defect reduction,%,15,11.2,75,Achieve 15% on 'Escaped-defect reduction' by 31 Dec 2026,2026-12-31,On Track
+G-0115,EMP-066,2026,Pipeline,Qualified leads generated,count,40,29.2,73,Achieve 40 count on 'Qualified leads generated' by 31 Dec 2026,2026-12-31,On Track
+G-0116,EMP-066,2026,Campaigns,Campaigns delivered on time,%,90,63.9,71,Achieve 90% on 'Campaigns delivered on time' by 31 Dec 2026,2026-12-31,On Track
+G-0117,EMP-067,2026,Responsiveness,Tickets resolved within SLA,%,92,54.3,59,Achieve 92% on 'Tickets resolved within SLA' by 31 Dec 2026,2026-12-31,At Risk
+G-0118,EMP-067,2026,Satisfaction,CSAT score,%,88,81.8,93,Achieve 88% on 'CSAT score' by 31 Dec 2026,2026-12-31,On Track
+G-0119,EMP-068,2026,Responsiveness,Tickets resolved within SLA,%,92,75.4,82,Achieve 92% on 'Tickets resolved within SLA' by 31 Dec 2026,2026-12-31,On Track
+G-0120,EMP-068,2026,Satisfaction,CSAT score,%,88,85.4,97,Achieve 88% on 'CSAT score' by 31 Dec 2026,2026-12-31,On Track
+G-0121,EMP-069,2026,Reliability,Deployments without rollback,%,95,72.2,76,Achieve 95% on 'Deployments without rollback' by 31 Dec 2026,2026-12-31,On Track
+G-0122,EMP-069,2026,Automation,Manual tasks automated,count,5,4.0,81,Achieve 5 count on 'Manual tasks automated' by 31 Dec 2026,2026-12-31,On Track
+G-0123,EMP-071,2026,Delivery,Sprint stories delivered,%,90,75.6,84,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0124,EMP-071,2026,Quality,Peer-reviewed PRs merged,count,20,15.4,77,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0125,EMP-072,2026,Delivery,Sprint stories delivered,%,90,78.3,87,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0126,EMP-072,2026,Quality,Peer-reviewed PRs merged,count,20,15.4,77,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0127,EMP-073,2026,Delivery,Sprint stories delivered,%,90,45.0,50,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0128,EMP-073,2026,Quality,Peer-reviewed PRs merged,count,20,4.8,24,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0129,EMP-074,2026,Delivery,Sprint stories delivered,%,90,63.0,70,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0130,EMP-074,2026,Quality,Peer-reviewed PRs merged,count,20,14.2,71,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0131,EMP-075,2026,Delivery,Sprint stories delivered,%,90,74.7,83,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0132,EMP-075,2026,Quality,Peer-reviewed PRs merged,count,20,12.4,62,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0133,EMP-076,2026,Responsiveness,Tickets resolved within SLA,%,92,75.4,82,Achieve 92% on 'Tickets resolved within SLA' by 31 Dec 2026,2026-12-31,On Track
+G-0134,EMP-076,2026,Satisfaction,CSAT score,%,88,71.3,81,Achieve 88% on 'CSAT score' by 31 Dec 2026,2026-12-31,On Track
+G-0135,EMP-077,2026,Reliability,Deployments without rollback,%,95,87.4,92,Achieve 95% on 'Deployments without rollback' by 31 Dec 2026,2026-12-31,On Track
+G-0136,EMP-077,2026,Automation,Manual tasks automated,count,5,3.9,77,Achieve 5 count on 'Manual tasks automated' by 31 Dec 2026,2026-12-31,On Track
+G-0137,EMP-078,2026,Delivery,Sprint stories delivered,%,90,80.1,89,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0138,EMP-078,2026,Quality,Peer-reviewed PRs merged,count,20,11.8,59,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0139,EMP-079,2026,Delivery,Sprint stories delivered,%,90,44.1,49,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0140,EMP-079,2026,Quality,Peer-reviewed PRs merged,count,20,8.2,41,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0141,EMP-080,2026,Delivery,Sprint stories delivered,%,90,70.2,78,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0142,EMP-080,2026,Quality,Peer-reviewed PRs merged,count,20,15.4,77,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0143,EMP-081,2026,Pipeline,Qualified leads generated,count,40,33.2,83,Achieve 40 count on 'Qualified leads generated' by 31 Dec 2026,2026-12-31,On Track
+G-0144,EMP-081,2026,Campaigns,Campaigns delivered on time,%,90,57.6,64,Achieve 90% on 'Campaigns delivered on time' by 31 Dec 2026,2026-12-31,At Risk
+G-0145,EMP-082,2026,Reliability,Deployments without rollback,%,95,58.9,62,Achieve 95% on 'Deployments without rollback' by 31 Dec 2026,2026-12-31,At Risk
+G-0146,EMP-082,2026,Automation,Manual tasks automated,count,5,3.4,67,Achieve 5 count on 'Manual tasks automated' by 31 Dec 2026,2026-12-31,At Risk
+G-0147,EMP-085,2026,Quality assurance,Test cases executed,count,150,132.0,88,Achieve 150 count on 'Test cases executed' by 31 Dec 2026,2026-12-31,On Track
+G-0148,EMP-085,2026,Defect prevention,Escaped-defect reduction,%,15,13.7,91,Achieve 15% on 'Escaped-defect reduction' by 31 Dec 2026,2026-12-31,On Track
+G-0149,EMP-086,2026,Pipeline,Qualified leads generated,count,40,31.6,79,Achieve 40 count on 'Qualified leads generated' by 31 Dec 2026,2026-12-31,On Track
+G-0150,EMP-086,2026,Campaigns,Campaigns delivered on time,%,90,65.7,73,Achieve 90% on 'Campaigns delivered on time' by 31 Dec 2026,2026-12-31,On Track
+G-0151,EMP-087,2026,Delivery,Sprint stories delivered,%,90,90.9,101,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,Completed
+G-0152,EMP-087,2026,Quality,Peer-reviewed PRs merged,count,20,16.2,81,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0153,EMP-088,2026,Quality assurance,Test cases executed,count,150,96.0,64,Achieve 150 count on 'Test cases executed' by 31 Dec 2026,2026-12-31,At Risk
+G-0154,EMP-088,2026,Defect prevention,Escaped-defect reduction,%,15,10.1,67,Achieve 15% on 'Escaped-defect reduction' by 31 Dec 2026,2026-12-31,At Risk
+G-0155,EMP-089,2026,Quality assurance,Test cases executed,count,150,121.5,81,Achieve 150 count on 'Test cases executed' by 31 Dec 2026,2026-12-31,On Track
+G-0156,EMP-089,2026,Defect prevention,Escaped-defect reduction,%,15,13.5,90,Achieve 15% on 'Escaped-defect reduction' by 31 Dec 2026,2026-12-31,On Track
+G-0157,EMP-090,2026,Delivery,Sprint stories delivered,%,90,66.6,74,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0158,EMP-090,2026,Quality,Peer-reviewed PRs merged,count,20,20.0,100,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,Completed
+G-0159,EMP-091,2026,Delivery,Sprint stories delivered,%,90,69.3,77,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0160,EMP-091,2026,Quality,Peer-reviewed PRs merged,count,20,17.6,88,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0161,EMP-092,2026,Accuracy,Reconciliations completed on time,%,98,53.9,55,Achieve 98% on 'Reconciliations completed on time' by 31 Dec 2026,2026-12-31,At Risk
+G-0162,EMP-092,2026,Reporting,Monthly reports on time,count,12,11.6,97,Achieve 12 count on 'Monthly reports on time' by 31 Dec 2026,2026-12-31,On Track
+G-0163,EMP-093,2026,Quality assurance,Test cases executed,count,150,94.5,63,Achieve 150 count on 'Test cases executed' by 31 Dec 2026,2026-12-31,At Risk
+G-0164,EMP-093,2026,Defect prevention,Escaped-defect reduction,%,15,10.1,67,Achieve 15% on 'Escaped-defect reduction' by 31 Dec 2026,2026-12-31,At Risk
+G-0165,EMP-094,2026,Accuracy,Reconciliations completed on time,%,98,69.6,71,Achieve 98% on 'Reconciliations completed on time' by 31 Dec 2026,2026-12-31,On Track
+G-0166,EMP-094,2026,Reporting,Monthly reports on time,count,12,11.3,94,Achieve 12 count on 'Monthly reports on time' by 31 Dec 2026,2026-12-31,On Track
+G-0167,EMP-095,2026,Delivery,Sprint stories delivered,%,90,66.6,74,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0168,EMP-095,2026,Quality,Peer-reviewed PRs merged,count,20,13.8,69,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0169,EMP-096,2026,Design delivery,Design tasks approved first time,%,80,63.2,79,Achieve 80% on 'Design tasks approved first time' by 31 Dec 2026,2026-12-31,On Track
+G-0170,EMP-096,2026,User research,Research sessions run,count,6,4.3,72,Achieve 6 count on 'Research sessions run' by 31 Dec 2026,2026-12-31,On Track
+G-0171,EMP-098,2026,Delivery,Sprint stories delivered,%,90,92.7,103,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,Completed
+G-0172,EMP-098,2026,Quality,Peer-reviewed PRs merged,count,20,19.8,99,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0173,EMP-099,2026,Delivery,Sprint stories delivered,%,90,77.4,86,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0174,EMP-099,2026,Quality,Peer-reviewed PRs merged,count,20,14.8,74,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0175,EMP-100,2026,Quality assurance,Test cases executed,count,150,73.5,49,Achieve 150 count on 'Test cases executed' by 31 Dec 2026,2026-12-31,At Risk
+G-0176,EMP-100,2026,Defect prevention,Escaped-defect reduction,%,15,9.9,66,Achieve 15% on 'Escaped-defect reduction' by 31 Dec 2026,2026-12-31,At Risk
+G-0177,EMP-101,2026,Delivery,Sprint stories delivered,%,90,52.2,58,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0178,EMP-101,2026,Quality,Peer-reviewed PRs merged,count,20,9.6,48,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0179,EMP-102,2026,Delivery,Sprint stories delivered,%,90,68.4,76,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0180,EMP-102,2026,Quality,Peer-reviewed PRs merged,count,20,13.8,69,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0181,EMP-103,2026,Accuracy,Reconciliations completed on time,%,98,71.5,73,Achieve 98% on 'Reconciliations completed on time' by 31 Dec 2026,2026-12-31,On Track
+G-0182,EMP-103,2026,Reporting,Monthly reports on time,count,12,8.0,67,Achieve 12 count on 'Monthly reports on time' by 31 Dec 2026,2026-12-31,At Risk
+G-0183,EMP-104,2026,Pipeline,Qualified leads generated,count,40,32.8,82,Achieve 40 count on 'Qualified leads generated' by 31 Dec 2026,2026-12-31,On Track
+G-0184,EMP-104,2026,Campaigns,Campaigns delivered on time,%,90,61.2,68,Achieve 90% on 'Campaigns delivered on time' by 31 Dec 2026,2026-12-31,At Risk
+G-0185,EMP-105,2026,Requirements,Requirement documents signed off,count,8,7.0,87,Achieve 8 count on 'Requirement documents signed off' by 31 Dec 2026,2026-12-31,On Track
+G-0186,EMP-105,2026,Stakeholder mgmt,Stakeholder satisfaction,%,85,57.8,68,Achieve 85% on 'Stakeholder satisfaction' by 31 Dec 2026,2026-12-31,At Risk
+G-0187,EMP-106,2026,Pipeline,Qualified leads generated,count,40,34.4,86,Achieve 40 count on 'Qualified leads generated' by 31 Dec 2026,2026-12-31,On Track
+G-0188,EMP-106,2026,Campaigns,Campaigns delivered on time,%,90,51.3,57,Achieve 90% on 'Campaigns delivered on time' by 31 Dec 2026,2026-12-31,At Risk
+G-0189,EMP-107,2026,Delivery,Sprint stories delivered,%,90,37.8,42,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0190,EMP-107,2026,Quality,Peer-reviewed PRs merged,count,20,11.4,57,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0191,EMP-108,2026,Design delivery,Design tasks approved first time,%,80,88.0,110,Achieve 80% on 'Design tasks approved first time' by 31 Dec 2026,2026-12-31,Completed
+G-0192,EMP-108,2026,User research,Research sessions run,count,6,3.7,61,Achieve 6 count on 'Research sessions run' by 31 Dec 2026,2026-12-31,At Risk
+G-0193,EMP-110,2026,Reliability,Deployments without rollback,%,95,55.1,58,Achieve 95% on 'Deployments without rollback' by 31 Dec 2026,2026-12-31,At Risk
+G-0194,EMP-110,2026,Automation,Manual tasks automated,count,5,3.8,75,Achieve 5 count on 'Manual tasks automated' by 31 Dec 2026,2026-12-31,On Track
+G-0195,EMP-111,2026,Reliability,Deployments without rollback,%,95,104.5,110,Achieve 95% on 'Deployments without rollback' by 31 Dec 2026,2026-12-31,Completed
+G-0196,EMP-111,2026,Automation,Manual tasks automated,count,5,5.0,101,Achieve 5 count on 'Manual tasks automated' by 31 Dec 2026,2026-12-31,Completed
+G-0197,EMP-112,2026,Reliability,Deployments without rollback,%,95,84.5,89,Achieve 95% on 'Deployments without rollback' by 31 Dec 2026,2026-12-31,On Track
+G-0198,EMP-112,2026,Automation,Manual tasks automated,count,5,3.8,76,Achieve 5 count on 'Manual tasks automated' by 31 Dec 2026,2026-12-31,On Track
+G-0199,EMP-113,2026,Requirements,Requirement documents signed off,count,8,5.8,72,Achieve 8 count on 'Requirement documents signed off' by 31 Dec 2026,2026-12-31,On Track
+G-0200,EMP-113,2026,Stakeholder mgmt,Stakeholder satisfaction,%,85,67.2,79,Achieve 85% on 'Stakeholder satisfaction' by 31 Dec 2026,2026-12-31,On Track
+G-0201,EMP-114,2026,HR operations,HR requests closed within SLA,%,95,53.2,56,Achieve 95% on 'HR requests closed within SLA' by 31 Dec 2026,2026-12-31,At Risk
+G-0202,EMP-114,2026,Talent,Roles closed within target time,%,80,57.6,72,Achieve 80% on 'Roles closed within target time' by 31 Dec 2026,2026-12-31,On Track
+G-0203,EMP-115,2026,Delivery,Sprint stories delivered,%,90,54.9,61,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0204,EMP-115,2026,Quality,Peer-reviewed PRs merged,count,20,18.2,91,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0205,EMP-116,2026,Delivery,Sprint stories delivered,%,90,47.7,53,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0206,EMP-116,2026,Quality,Peer-reviewed PRs merged,count,20,10.0,50,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0207,EMP-117,2026,Delivery,Sprint stories delivered,%,90,53.1,59,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0208,EMP-117,2026,Quality,Peer-reviewed PRs merged,count,20,13.4,67,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0209,EMP-118,2026,Operations,Service requests closed within SLA,%,92,69.0,75,Achieve 92% on 'Service requests closed within SLA' by 31 Dec 2026,2026-12-31,On Track
+G-0210,EMP-118,2026,Vendor mgmt,Vendor reviews completed,count,4,2.3,58,Achieve 4 count on 'Vendor reviews completed' by 31 Dec 2026,2026-12-31,At Risk
+G-0211,EMP-119,2026,Delivery,Sprint stories delivered,%,90,71.1,79,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0212,EMP-119,2026,Quality,Peer-reviewed PRs merged,count,20,13.0,65,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0213,EMP-121,2026,Delivery,Sprint stories delivered,%,90,61.2,68,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0214,EMP-121,2026,Quality,Peer-reviewed PRs merged,count,20,10.4,52,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0215,EMP-122,2026,Requirements,Requirement documents signed off,count,8,4.4,55,Achieve 8 count on 'Requirement documents signed off' by 31 Dec 2026,2026-12-31,At Risk
+G-0216,EMP-122,2026,Stakeholder mgmt,Stakeholder satisfaction,%,85,49.3,58,Achieve 85% on 'Stakeholder satisfaction' by 31 Dec 2026,2026-12-31,At Risk
+G-0217,EMP-123,2026,Delivery,Sprint stories delivered,%,90,48.6,54,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0218,EMP-123,2026,Quality,Peer-reviewed PRs merged,count,20,8.0,40,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0219,EMP-124,2026,Accuracy,Reconciliations completed on time,%,98,80.4,82,Achieve 98% on 'Reconciliations completed on time' by 31 Dec 2026,2026-12-31,On Track
+G-0220,EMP-124,2026,Reporting,Monthly reports on time,count,12,11.2,93,Achieve 12 count on 'Monthly reports on time' by 31 Dec 2026,2026-12-31,On Track
+G-0221,EMP-125,2026,Delivery,Sprint stories delivered,%,90,58.5,65,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0222,EMP-125,2026,Quality,Peer-reviewed PRs merged,count,20,12.8,64,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0223,EMP-126,2026,Accuracy,Reconciliations completed on time,%,98,75.5,77,Achieve 98% on 'Reconciliations completed on time' by 31 Dec 2026,2026-12-31,On Track
+G-0224,EMP-126,2026,Reporting,Monthly reports on time,count,12,5.2,43,Achieve 12 count on 'Monthly reports on time' by 31 Dec 2026,2026-12-31,At Risk
+G-0225,EMP-127,2026,Delivery,Sprint stories delivered,%,90,78.3,87,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0226,EMP-127,2026,Quality,Peer-reviewed PRs merged,count,20,12.2,61,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0227,EMP-128,2026,HR operations,HR requests closed within SLA,%,95,89.3,94,Achieve 95% on 'HR requests closed within SLA' by 31 Dec 2026,2026-12-31,On Track
+G-0228,EMP-128,2026,Talent,Roles closed within target time,%,80,76.0,95,Achieve 80% on 'Roles closed within target time' by 31 Dec 2026,2026-12-31,On Track
+G-0229,EMP-129,2026,Pipeline,Qualified leads generated,count,40,24.4,61,Achieve 40 count on 'Qualified leads generated' by 31 Dec 2026,2026-12-31,At Risk
+G-0230,EMP-129,2026,Campaigns,Campaigns delivered on time,%,90,47.7,53,Achieve 90% on 'Campaigns delivered on time' by 31 Dec 2026,2026-12-31,At Risk
+G-0231,EMP-130,2026,Delivery,Sprint stories delivered,%,90,41.4,46,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0232,EMP-130,2026,Quality,Peer-reviewed PRs merged,count,20,12.4,62,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0233,EMP-131,2026,Design delivery,Design tasks approved first time,%,80,58.4,73,Achieve 80% on 'Design tasks approved first time' by 31 Dec 2026,2026-12-31,On Track
+G-0234,EMP-131,2026,User research,Research sessions run,count,6,3.2,54,Achieve 6 count on 'Research sessions run' by 31 Dec 2026,2026-12-31,At Risk
+G-0235,EMP-136,2026,HR operations,HR requests closed within SLA,%,95,91.2,96,Achieve 95% on 'HR requests closed within SLA' by 31 Dec 2026,2026-12-31,On Track
+G-0236,EMP-136,2026,Talent,Roles closed within target time,%,80,61.6,77,Achieve 80% on 'Roles closed within target time' by 31 Dec 2026,2026-12-31,On Track
+G-0237,EMP-137,2026,Delivery,Sprint stories delivered,%,90,79.2,88,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0238,EMP-137,2026,Quality,Peer-reviewed PRs merged,count,20,15.4,77,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0239,EMP-138,2026,Reliability,Deployments without rollback,%,95,68.4,72,Achieve 95% on 'Deployments without rollback' by 31 Dec 2026,2026-12-31,On Track
+G-0240,EMP-138,2026,Automation,Manual tasks automated,count,5,3.3,66,Achieve 5 count on 'Manual tasks automated' by 31 Dec 2026,2026-12-31,At Risk
+G-0241,EMP-139,2026,Accuracy,Reconciliations completed on time,%,98,62.7,64,Achieve 98% on 'Reconciliations completed on time' by 31 Dec 2026,2026-12-31,At Risk
+G-0242,EMP-139,2026,Reporting,Monthly reports on time,count,12,8.5,71,Achieve 12 count on 'Monthly reports on time' by 31 Dec 2026,2026-12-31,On Track
+G-0243,EMP-140,2026,Pipeline,Qualified leads generated,count,40,26.4,66,Achieve 40 count on 'Qualified leads generated' by 31 Dec 2026,2026-12-31,At Risk
+G-0244,EMP-140,2026,Campaigns,Campaigns delivered on time,%,90,55.8,62,Achieve 90% on 'Campaigns delivered on time' by 31 Dec 2026,2026-12-31,At Risk
+G-0245,EMP-141,2026,Delivery,Sprint stories delivered,%,90,92.7,103,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,Completed
+G-0246,EMP-141,2026,Quality,Peer-reviewed PRs merged,count,20,17.2,86,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0247,EMP-142,2026,Delivery,Sprint stories delivered,%,90,35.1,39,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0248,EMP-142,2026,Quality,Peer-reviewed PRs merged,count,20,11.6,58,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0249,EMP-143,2026,Quality assurance,Test cases executed,count,150,121.5,81,Achieve 150 count on 'Test cases executed' by 31 Dec 2026,2026-12-31,On Track
+G-0250,EMP-143,2026,Defect prevention,Escaped-defect reduction,%,15,9.2,61,Achieve 15% on 'Escaped-defect reduction' by 31 Dec 2026,2026-12-31,At Risk
+G-0251,EMP-144,2026,Delivery,Sprint stories delivered,%,90,91.8,102,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,Completed
+G-0252,EMP-144,2026,Quality,Peer-reviewed PRs merged,count,20,14.8,74,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0253,EMP-145,2026,Operations,Service requests closed within SLA,%,92,58.0,63,Achieve 92% on 'Service requests closed within SLA' by 31 Dec 2026,2026-12-31,At Risk
+G-0254,EMP-145,2026,Vendor mgmt,Vendor reviews completed,count,4,2.8,69,Achieve 4 count on 'Vendor reviews completed' by 31 Dec 2026,2026-12-31,At Risk
+G-0255,EMP-146,2026,Pipeline,Qualified leads generated,count,40,32.4,81,Achieve 40 count on 'Qualified leads generated' by 31 Dec 2026,2026-12-31,On Track
+G-0256,EMP-146,2026,Campaigns,Campaigns delivered on time,%,90,53.1,59,Achieve 90% on 'Campaigns delivered on time' by 31 Dec 2026,2026-12-31,At Risk
+G-0257,EMP-147,2026,Quality assurance,Test cases executed,count,150,123.0,82,Achieve 150 count on 'Test cases executed' by 31 Dec 2026,2026-12-31,On Track
+G-0258,EMP-147,2026,Defect prevention,Escaped-defect reduction,%,15,16.2,108,Achieve 15% on 'Escaped-defect reduction' by 31 Dec 2026,2026-12-31,Completed
+G-0259,EMP-148,2026,Delivery,Sprint stories delivered,%,90,63.9,71,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0260,EMP-148,2026,Quality,Peer-reviewed PRs merged,count,20,18.4,92,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0261,EMP-149,2026,Reliability,Deployments without rollback,%,95,38.0,40,Achieve 95% on 'Deployments without rollback' by 31 Dec 2026,2026-12-31,At Risk
+G-0262,EMP-149,2026,Automation,Manual tasks automated,count,5,2.4,47,Achieve 5 count on 'Manual tasks automated' by 31 Dec 2026,2026-12-31,At Risk
+G-0263,EMP-150,2026,Delivery,Sprint stories delivered,%,90,55.8,62,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0264,EMP-150,2026,Quality,Peer-reviewed PRs merged,count,20,14.2,71,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0265,EMP-151,2026,Delivery,Sprint stories delivered,%,90,49.5,55,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0266,EMP-151,2026,Quality,Peer-reviewed PRs merged,count,20,13.6,68,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0267,EMP-154,2026,Delivery,Sprint stories delivered,%,90,57.6,64,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0268,EMP-154,2026,Quality,Peer-reviewed PRs merged,count,20,13.6,68,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0269,EMP-155,2026,Delivery,Sprint stories delivered,%,90,78.3,87,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0270,EMP-155,2026,Quality,Peer-reviewed PRs merged,count,20,16.2,81,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0271,EMP-156,2026,Reliability,Deployments without rollback,%,95,77.9,82,Achieve 95% on 'Deployments without rollback' by 31 Dec 2026,2026-12-31,On Track
+G-0272,EMP-156,2026,Automation,Manual tasks automated,count,5,3.4,67,Achieve 5 count on 'Manual tasks automated' by 31 Dec 2026,2026-12-31,At Risk
+G-0273,EMP-158,2026,Delivery,Sprint stories delivered,%,90,81.0,90,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0274,EMP-158,2026,Quality,Peer-reviewed PRs merged,count,20,15.2,76,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0275,EMP-159,2026,Delivery,Sprint stories delivered,%,90,60.3,67,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0276,EMP-159,2026,Quality,Peer-reviewed PRs merged,count,20,15.2,76,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0277,EMP-160,2026,Delivery,Sprint stories delivered,%,90,78.3,87,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0278,EMP-160,2026,Quality,Peer-reviewed PRs merged,count,20,13.6,68,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0279,EMP-161,2026,Quality assurance,Test cases executed,count,150,67.5,45,Achieve 150 count on 'Test cases executed' by 31 Dec 2026,2026-12-31,At Risk
+G-0280,EMP-161,2026,Defect prevention,Escaped-defect reduction,%,15,10.5,70,Achieve 15% on 'Escaped-defect reduction' by 31 Dec 2026,2026-12-31,On Track
+G-0281,EMP-164,2026,Requirements,Requirement documents signed off,count,8,6.8,85,Achieve 8 count on 'Requirement documents signed off' by 31 Dec 2026,2026-12-31,On Track
+G-0282,EMP-164,2026,Stakeholder mgmt,Stakeholder satisfaction,%,85,53.5,63,Achieve 85% on 'Stakeholder satisfaction' by 31 Dec 2026,2026-12-31,At Risk
+G-0283,EMP-165,2026,Delivery,Sprint stories delivered,%,90,69.3,77,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0284,EMP-165,2026,Quality,Peer-reviewed PRs merged,count,20,13.2,66,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0285,EMP-166,2026,Reliability,Deployments without rollback,%,95,56.0,59,Achieve 95% on 'Deployments without rollback' by 31 Dec 2026,2026-12-31,At Risk
+G-0286,EMP-166,2026,Automation,Manual tasks automated,count,5,2.8,56,Achieve 5 count on 'Manual tasks automated' by 31 Dec 2026,2026-12-31,At Risk
+G-0287,EMP-167,2026,Design delivery,Design tasks approved first time,%,80,75.2,94,Achieve 80% on 'Design tasks approved first time' by 31 Dec 2026,2026-12-31,On Track
+G-0288,EMP-167,2026,User research,Research sessions run,count,6,3.5,59,Achieve 6 count on 'Research sessions run' by 31 Dec 2026,2026-12-31,At Risk
+G-0289,EMP-168,2026,Quality assurance,Test cases executed,count,150,130.5,87,Achieve 150 count on 'Test cases executed' by 31 Dec 2026,2026-12-31,On Track
+G-0290,EMP-168,2026,Defect prevention,Escaped-defect reduction,%,15,14.8,99,Achieve 15% on 'Escaped-defect reduction' by 31 Dec 2026,2026-12-31,On Track
+G-0291,EMP-170,2026,Accuracy,Reconciliations completed on time,%,98,100.9,103,Achieve 98% on 'Reconciliations completed on time' by 31 Dec 2026,2026-12-31,Completed
+G-0292,EMP-170,2026,Reporting,Monthly reports on time,count,12,10.9,91,Achieve 12 count on 'Monthly reports on time' by 31 Dec 2026,2026-12-31,On Track
+G-0293,EMP-171,2026,Pipeline,Qualified leads generated,count,40,23.6,59,Achieve 40 count on 'Qualified leads generated' by 31 Dec 2026,2026-12-31,At Risk
+G-0294,EMP-171,2026,Campaigns,Campaigns delivered on time,%,90,79.2,88,Achieve 90% on 'Campaigns delivered on time' by 31 Dec 2026,2026-12-31,On Track
+G-0295,EMP-172,2026,Delivery,Sprint stories delivered,%,90,60.3,67,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0296,EMP-172,2026,Quality,Peer-reviewed PRs merged,count,20,17.4,87,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0297,EMP-173,2026,Design delivery,Design tasks approved first time,%,80,83.2,104,Achieve 80% on 'Design tasks approved first time' by 31 Dec 2026,2026-12-31,Completed
+G-0298,EMP-173,2026,User research,Research sessions run,count,6,5.3,88,Achieve 6 count on 'Research sessions run' by 31 Dec 2026,2026-12-31,On Track
+G-0299,EMP-174,2026,Quality assurance,Test cases executed,count,150,127.5,85,Achieve 150 count on 'Test cases executed' by 31 Dec 2026,2026-12-31,On Track
+G-0300,EMP-174,2026,Defect prevention,Escaped-defect reduction,%,15,10.5,70,Achieve 15% on 'Escaped-defect reduction' by 31 Dec 2026,2026-12-31,On Track
+G-0301,EMP-176,2026,Accuracy,Reconciliations completed on time,%,98,78.4,80,Achieve 98% on 'Reconciliations completed on time' by 31 Dec 2026,2026-12-31,On Track
+G-0302,EMP-176,2026,Reporting,Monthly reports on time,count,12,5.9,49,Achieve 12 count on 'Monthly reports on time' by 31 Dec 2026,2026-12-31,At Risk
+G-0303,EMP-177,2026,Delivery,Sprint stories delivered,%,90,66.6,74,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0304,EMP-177,2026,Quality,Peer-reviewed PRs merged,count,20,13.0,65,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0305,EMP-179,2026,Delivery,Sprint stories delivered,%,90,78.3,87,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0306,EMP-179,2026,Quality,Peer-reviewed PRs merged,count,20,14.6,73,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0307,EMP-180,2026,Requirements,Requirement documents signed off,count,8,8.8,110,Achieve 8 count on 'Requirement documents signed off' by 31 Dec 2026,2026-12-31,Completed
+G-0308,EMP-180,2026,Stakeholder mgmt,Stakeholder satisfaction,%,85,88.4,104,Achieve 85% on 'Stakeholder satisfaction' by 31 Dec 2026,2026-12-31,Completed
+G-0309,EMP-181,2026,Reliability,Deployments without rollback,%,95,77.9,82,Achieve 95% on 'Deployments without rollback' by 31 Dec 2026,2026-12-31,On Track
+G-0310,EMP-181,2026,Automation,Manual tasks automated,count,5,4.7,93,Achieve 5 count on 'Manual tasks automated' by 31 Dec 2026,2026-12-31,On Track
+G-0311,EMP-182,2026,Accuracy,Reconciliations completed on time,%,98,85.3,87,Achieve 98% on 'Reconciliations completed on time' by 31 Dec 2026,2026-12-31,On Track
+G-0312,EMP-182,2026,Reporting,Monthly reports on time,count,12,10.0,83,Achieve 12 count on 'Monthly reports on time' by 31 Dec 2026,2026-12-31,On Track
+G-0313,EMP-183,2026,Design delivery,Design tasks approved first time,%,80,37.6,47,Achieve 80% on 'Design tasks approved first time' by 31 Dec 2026,2026-12-31,At Risk
+G-0314,EMP-183,2026,User research,Research sessions run,count,6,3.8,63,Achieve 6 count on 'Research sessions run' by 31 Dec 2026,2026-12-31,At Risk
+G-0315,EMP-184,2026,Delivery,Sprint stories delivered,%,90,96.3,107,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,Completed
+G-0316,EMP-184,2026,Quality,Peer-reviewed PRs merged,count,20,15.0,75,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0317,EMP-185,2026,Delivery,Sprint stories delivered,%,90,74.7,83,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0318,EMP-185,2026,Quality,Peer-reviewed PRs merged,count,20,16.2,81,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0319,EMP-186,2026,Requirements,Requirement documents signed off,count,8,4.1,51,Achieve 8 count on 'Requirement documents signed off' by 31 Dec 2026,2026-12-31,At Risk
+G-0320,EMP-186,2026,Stakeholder mgmt,Stakeholder satisfaction,%,85,30.6,36,Achieve 85% on 'Stakeholder satisfaction' by 31 Dec 2026,2026-12-31,At Risk
+G-0321,EMP-187,2026,Delivery,Sprint stories delivered,%,90,64.8,72,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0322,EMP-187,2026,Quality,Peer-reviewed PRs merged,count,20,20.6,103,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,Completed
+G-0323,EMP-188,2026,Accuracy,Reconciliations completed on time,%,98,67.6,69,Achieve 98% on 'Reconciliations completed on time' by 31 Dec 2026,2026-12-31,At Risk
+G-0324,EMP-188,2026,Reporting,Monthly reports on time,count,12,8.4,70,Achieve 12 count on 'Monthly reports on time' by 31 Dec 2026,2026-12-31,On Track
+G-0325,EMP-189,2026,Quality assurance,Test cases executed,count,150,121.5,81,Achieve 150 count on 'Test cases executed' by 31 Dec 2026,2026-12-31,On Track
+G-0326,EMP-189,2026,Defect prevention,Escaped-defect reduction,%,15,16.1,107,Achieve 15% on 'Escaped-defect reduction' by 31 Dec 2026,2026-12-31,Completed
+G-0327,EMP-190,2026,Responsiveness,Tickets resolved within SLA,%,92,71.8,78,Achieve 92% on 'Tickets resolved within SLA' by 31 Dec 2026,2026-12-31,On Track
+G-0328,EMP-190,2026,Satisfaction,CSAT score,%,88,64.2,73,Achieve 88% on 'CSAT score' by 31 Dec 2026,2026-12-31,On Track
+G-0329,EMP-191,2026,Delivery,Sprint stories delivered,%,90,93.6,104,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,Completed
+G-0330,EMP-191,2026,Quality,Peer-reviewed PRs merged,count,20,18.8,94,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0331,EMP-192,2026,Delivery,Sprint stories delivered,%,90,36.0,40,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0332,EMP-192,2026,Quality,Peer-reviewed PRs merged,count,20,7.4,37,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0333,EMP-193,2026,Design delivery,Design tasks approved first time,%,80,70.4,88,Achieve 80% on 'Design tasks approved first time' by 31 Dec 2026,2026-12-31,On Track
+G-0334,EMP-193,2026,User research,Research sessions run,count,6,4.5,75,Achieve 6 count on 'Research sessions run' by 31 Dec 2026,2026-12-31,On Track
+G-0335,EMP-194,2026,Responsiveness,Tickets resolved within SLA,%,92,58.9,64,Achieve 92% on 'Tickets resolved within SLA' by 31 Dec 2026,2026-12-31,At Risk
+G-0336,EMP-194,2026,Satisfaction,CSAT score,%,88,53.7,61,Achieve 88% on 'CSAT score' by 31 Dec 2026,2026-12-31,At Risk
+G-0337,EMP-195,2026,Delivery,Sprint stories delivered,%,90,63.9,71,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0338,EMP-195,2026,Quality,Peer-reviewed PRs merged,count,20,14.0,70,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0339,EMP-196,2026,Delivery,Sprint stories delivered,%,90,56.7,63,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0340,EMP-196,2026,Quality,Peer-reviewed PRs merged,count,20,14.8,74,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0341,EMP-197,2026,Delivery,Sprint stories delivered,%,90,70.2,78,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0342,EMP-197,2026,Quality,Peer-reviewed PRs merged,count,20,16.8,84,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0343,EMP-198,2026,Design delivery,Design tasks approved first time,%,80,68.0,85,Achieve 80% on 'Design tasks approved first time' by 31 Dec 2026,2026-12-31,On Track
+G-0344,EMP-198,2026,User research,Research sessions run,count,6,3.7,61,Achieve 6 count on 'Research sessions run' by 31 Dec 2026,2026-12-31,At Risk
+G-0345,EMP-199,2026,Requirements,Requirement documents signed off,count,8,6.4,80,Achieve 8 count on 'Requirement documents signed off' by 31 Dec 2026,2026-12-31,On Track
+G-0346,EMP-199,2026,Stakeholder mgmt,Stakeholder satisfaction,%,85,75.7,89,Achieve 85% on 'Stakeholder satisfaction' by 31 Dec 2026,2026-12-31,On Track
+G-0347,EMP-200,2026,Delivery,Sprint stories delivered,%,90,49.5,55,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0348,EMP-200,2026,Quality,Peer-reviewed PRs merged,count,20,12.4,62,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0349,EMP-201,2026,Delivery,Sprint stories delivered,%,90,80.1,89,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0350,EMP-201,2026,Quality,Peer-reviewed PRs merged,count,20,17.4,87,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0351,EMP-202,2026,Design delivery,Design tasks approved first time,%,80,83.2,104,Achieve 80% on 'Design tasks approved first time' by 31 Dec 2026,2026-12-31,Completed
+G-0352,EMP-202,2026,User research,Research sessions run,count,6,4.9,81,Achieve 6 count on 'Research sessions run' by 31 Dec 2026,2026-12-31,On Track
+G-0353,EMP-203,2026,Requirements,Requirement documents signed off,count,8,5.8,73,Achieve 8 count on 'Requirement documents signed off' by 31 Dec 2026,2026-12-31,On Track
+G-0354,EMP-203,2026,Stakeholder mgmt,Stakeholder satisfaction,%,85,76.5,90,Achieve 85% on 'Stakeholder satisfaction' by 31 Dec 2026,2026-12-31,On Track
+G-0355,EMP-204,2026,Quality assurance,Test cases executed,count,150,118.5,79,Achieve 150 count on 'Test cases executed' by 31 Dec 2026,2026-12-31,On Track
+G-0356,EMP-204,2026,Defect prevention,Escaped-defect reduction,%,15,14.1,94,Achieve 15% on 'Escaped-defect reduction' by 31 Dec 2026,2026-12-31,On Track
+G-0357,EMP-207,2026,Quality assurance,Test cases executed,count,150,94.5,63,Achieve 150 count on 'Test cases executed' by 31 Dec 2026,2026-12-31,At Risk
+G-0358,EMP-207,2026,Defect prevention,Escaped-defect reduction,%,15,9.9,66,Achieve 15% on 'Escaped-defect reduction' by 31 Dec 2026,2026-12-31,At Risk
+G-0359,EMP-209,2026,Delivery,Sprint stories delivered,%,90,52.2,58,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0360,EMP-209,2026,Quality,Peer-reviewed PRs merged,count,20,13.0,65,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0361,EMP-210,2026,Delivery,Sprint stories delivered,%,90,74.7,83,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0362,EMP-210,2026,Quality,Peer-reviewed PRs merged,count,20,17.4,87,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0363,EMP-211,2026,Pipeline,Qualified leads generated,count,40,28.4,71,Achieve 40 count on 'Qualified leads generated' by 31 Dec 2026,2026-12-31,On Track
+G-0364,EMP-211,2026,Campaigns,Campaigns delivered on time,%,90,62.1,69,Achieve 90% on 'Campaigns delivered on time' by 31 Dec 2026,2026-12-31,At Risk
+G-0365,EMP-212,2026,Accuracy,Reconciliations completed on time,%,98,51.9,53,Achieve 98% on 'Reconciliations completed on time' by 31 Dec 2026,2026-12-31,At Risk
+G-0366,EMP-212,2026,Reporting,Monthly reports on time,count,12,8.3,69,Achieve 12 count on 'Monthly reports on time' by 31 Dec 2026,2026-12-31,At Risk
+G-0367,EMP-213,2026,Delivery,Sprint stories delivered,%,90,75.6,84,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0368,EMP-213,2026,Quality,Peer-reviewed PRs merged,count,20,14.2,71,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0369,EMP-214,2026,Pipeline,Qualified leads generated,count,40,26.8,67,Achieve 40 count on 'Qualified leads generated' by 31 Dec 2026,2026-12-31,At Risk
+G-0370,EMP-214,2026,Campaigns,Campaigns delivered on time,%,90,79.2,88,Achieve 90% on 'Campaigns delivered on time' by 31 Dec 2026,2026-12-31,On Track
+G-0371,EMP-215,2026,Pipeline,Qualified leads generated,count,40,22.0,55,Achieve 40 count on 'Qualified leads generated' by 31 Dec 2026,2026-12-31,At Risk
+G-0372,EMP-215,2026,Campaigns,Campaigns delivered on time,%,90,50.4,56,Achieve 90% on 'Campaigns delivered on time' by 31 Dec 2026,2026-12-31,At Risk
+G-0373,EMP-216,2026,Requirements,Requirement documents signed off,count,8,7.4,93,Achieve 8 count on 'Requirement documents signed off' by 31 Dec 2026,2026-12-31,On Track
+G-0374,EMP-216,2026,Stakeholder mgmt,Stakeholder satisfaction,%,85,73.1,86,Achieve 85% on 'Stakeholder satisfaction' by 31 Dec 2026,2026-12-31,On Track
+G-0375,EMP-217,2026,Responsiveness,Tickets resolved within SLA,%,92,73.6,80,Achieve 92% on 'Tickets resolved within SLA' by 31 Dec 2026,2026-12-31,On Track
+G-0376,EMP-217,2026,Satisfaction,CSAT score,%,88,82.7,94,Achieve 88% on 'CSAT score' by 31 Dec 2026,2026-12-31,On Track
+G-0377,EMP-218,2026,Requirements,Requirement documents signed off,count,8,4.9,61,Achieve 8 count on 'Requirement documents signed off' by 31 Dec 2026,2026-12-31,At Risk
+G-0378,EMP-218,2026,Stakeholder mgmt,Stakeholder satisfaction,%,85,71.4,84,Achieve 85% on 'Stakeholder satisfaction' by 31 Dec 2026,2026-12-31,On Track
+G-0379,EMP-219,2026,Requirements,Requirement documents signed off,count,8,5.0,62,Achieve 8 count on 'Requirement documents signed off' by 31 Dec 2026,2026-12-31,At Risk
+G-0380,EMP-219,2026,Stakeholder mgmt,Stakeholder satisfaction,%,85,38.2,45,Achieve 85% on 'Stakeholder satisfaction' by 31 Dec 2026,2026-12-31,At Risk
+G-0381,EMP-220,2026,Reliability,Deployments without rollback,%,95,88.3,93,Achieve 95% on 'Deployments without rollback' by 31 Dec 2026,2026-12-31,On Track
+G-0382,EMP-220,2026,Automation,Manual tasks automated,count,5,4.4,88,Achieve 5 count on 'Manual tasks automated' by 31 Dec 2026,2026-12-31,On Track
+G-0383,EMP-221,2026,Operations,Service requests closed within SLA,%,92,81.0,88,Achieve 92% on 'Service requests closed within SLA' by 31 Dec 2026,2026-12-31,On Track
+G-0384,EMP-221,2026,Vendor mgmt,Vendor reviews completed,count,4,2.6,66,Achieve 4 count on 'Vendor reviews completed' by 31 Dec 2026,2026-12-31,At Risk
+G-0385,EMP-222,2026,Delivery,Sprint stories delivered,%,90,74.7,83,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0386,EMP-222,2026,Quality,Peer-reviewed PRs merged,count,20,15.8,79,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0387,EMP-224,2026,Pipeline,Qualified leads generated,count,40,27.2,68,Achieve 40 count on 'Qualified leads generated' by 31 Dec 2026,2026-12-31,At Risk
+G-0388,EMP-224,2026,Campaigns,Campaigns delivered on time,%,90,51.3,57,Achieve 90% on 'Campaigns delivered on time' by 31 Dec 2026,2026-12-31,At Risk
+G-0389,EMP-225,2026,Responsiveness,Tickets resolved within SLA,%,92,62.6,68,Achieve 92% on 'Tickets resolved within SLA' by 31 Dec 2026,2026-12-31,At Risk
+G-0390,EMP-225,2026,Satisfaction,CSAT score,%,88,59.0,67,Achieve 88% on 'CSAT score' by 31 Dec 2026,2026-12-31,At Risk
+G-0391,EMP-226,2026,Delivery,Sprint stories delivered,%,90,67.5,75,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0392,EMP-226,2026,Quality,Peer-reviewed PRs merged,count,20,11.8,59,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0393,EMP-227,2026,Requirements,Requirement documents signed off,count,8,6.7,84,Achieve 8 count on 'Requirement documents signed off' by 31 Dec 2026,2026-12-31,On Track
+G-0394,EMP-227,2026,Stakeholder mgmt,Stakeholder satisfaction,%,85,83.3,98,Achieve 85% on 'Stakeholder satisfaction' by 31 Dec 2026,2026-12-31,On Track
+G-0395,EMP-228,2026,Delivery,Sprint stories delivered,%,90,61.2,68,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0396,EMP-228,2026,Quality,Peer-reviewed PRs merged,count,20,18.2,91,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0397,EMP-229,2026,Accuracy,Reconciliations completed on time,%,98,98.0,100,Achieve 98% on 'Reconciliations completed on time' by 31 Dec 2026,2026-12-31,Completed
+G-0398,EMP-229,2026,Reporting,Monthly reports on time,count,12,12.4,103,Achieve 12 count on 'Monthly reports on time' by 31 Dec 2026,2026-12-31,Completed
+G-0399,EMP-230,2026,Pipeline,Qualified leads generated,count,40,34.8,87,Achieve 40 count on 'Qualified leads generated' by 31 Dec 2026,2026-12-31,On Track
+G-0400,EMP-230,2026,Campaigns,Campaigns delivered on time,%,90,69.3,77,Achieve 90% on 'Campaigns delivered on time' by 31 Dec 2026,2026-12-31,On Track
+G-0401,EMP-231,2026,Design delivery,Design tasks approved first time,%,80,66.4,83,Achieve 80% on 'Design tasks approved first time' by 31 Dec 2026,2026-12-31,On Track
+G-0402,EMP-231,2026,User research,Research sessions run,count,6,5.2,86,Achieve 6 count on 'Research sessions run' by 31 Dec 2026,2026-12-31,On Track
+G-0403,EMP-232,2026,Reliability,Deployments without rollback,%,95,79.8,84,Achieve 95% on 'Deployments without rollback' by 31 Dec 2026,2026-12-31,On Track
+G-0404,EMP-232,2026,Automation,Manual tasks automated,count,5,5.3,106,Achieve 5 count on 'Manual tasks automated' by 31 Dec 2026,2026-12-31,Completed
+G-0405,EMP-233,2026,Requirements,Requirement documents signed off,count,8,6.7,84,Achieve 8 count on 'Requirement documents signed off' by 31 Dec 2026,2026-12-31,On Track
+G-0406,EMP-233,2026,Stakeholder mgmt,Stakeholder satisfaction,%,85,57.0,67,Achieve 85% on 'Stakeholder satisfaction' by 31 Dec 2026,2026-12-31,At Risk
+G-0407,EMP-234,2026,Delivery,Sprint stories delivered,%,90,84.6,94,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0408,EMP-234,2026,Quality,Peer-reviewed PRs merged,count,20,14.6,73,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0409,EMP-235,2026,Reliability,Deployments without rollback,%,95,64.6,68,Achieve 95% on 'Deployments without rollback' by 31 Dec 2026,2026-12-31,At Risk
+G-0410,EMP-235,2026,Automation,Manual tasks automated,count,5,3.6,72,Achieve 5 count on 'Manual tasks automated' by 31 Dec 2026,2026-12-31,On Track
+G-0411,EMP-236,2026,Delivery,Sprint stories delivered,%,90,87.3,97,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0412,EMP-236,2026,Quality,Peer-reviewed PRs merged,count,20,20.2,101,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,Completed
+G-0413,EMP-237,2026,Design delivery,Design tasks approved first time,%,80,87.2,109,Achieve 80% on 'Design tasks approved first time' by 31 Dec 2026,2026-12-31,Completed
+G-0414,EMP-237,2026,User research,Research sessions run,count,6,6.6,110,Achieve 6 count on 'Research sessions run' by 31 Dec 2026,2026-12-31,Completed
+G-0415,EMP-238,2026,Operations,Service requests closed within SLA,%,92,77.3,84,Achieve 92% on 'Service requests closed within SLA' by 31 Dec 2026,2026-12-31,On Track
+G-0416,EMP-238,2026,Vendor mgmt,Vendor reviews completed,count,4,3.0,76,Achieve 4 count on 'Vendor reviews completed' by 31 Dec 2026,2026-12-31,On Track
+G-0417,EMP-239,2026,Delivery,Sprint stories delivered,%,90,76.5,85,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0418,EMP-239,2026,Quality,Peer-reviewed PRs merged,count,20,17.6,88,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0419,EMP-240,2026,Reliability,Deployments without rollback,%,95,81.7,86,Achieve 95% on 'Deployments without rollback' by 31 Dec 2026,2026-12-31,On Track
+G-0420,EMP-240,2026,Automation,Manual tasks automated,count,5,3.5,69,Achieve 5 count on 'Manual tasks automated' by 31 Dec 2026,2026-12-31,At Risk
+G-0421,EMP-241,2026,Requirements,Requirement documents signed off,count,8,7.3,91,Achieve 8 count on 'Requirement documents signed off' by 31 Dec 2026,2026-12-31,On Track
+G-0422,EMP-241,2026,Stakeholder mgmt,Stakeholder satisfaction,%,85,85.0,100,Achieve 85% on 'Stakeholder satisfaction' by 31 Dec 2026,2026-12-31,Completed
+G-0423,EMP-242,2026,Pipeline,Qualified leads generated,count,40,33.2,83,Achieve 40 count on 'Qualified leads generated' by 31 Dec 2026,2026-12-31,On Track
+G-0424,EMP-242,2026,Campaigns,Campaigns delivered on time,%,90,73.8,82,Achieve 90% on 'Campaigns delivered on time' by 31 Dec 2026,2026-12-31,On Track
+G-0425,EMP-243,2026,Requirements,Requirement documents signed off,count,8,5.8,73,Achieve 8 count on 'Requirement documents signed off' by 31 Dec 2026,2026-12-31,On Track
+G-0426,EMP-243,2026,Stakeholder mgmt,Stakeholder satisfaction,%,85,51.0,60,Achieve 85% on 'Stakeholder satisfaction' by 31 Dec 2026,2026-12-31,At Risk
+G-0427,EMP-245,2026,Responsiveness,Tickets resolved within SLA,%,92,30.4,33,Achieve 92% on 'Tickets resolved within SLA' by 31 Dec 2026,2026-12-31,At Risk
+G-0428,EMP-245,2026,Satisfaction,CSAT score,%,88,54.6,62,Achieve 88% on 'CSAT score' by 31 Dec 2026,2026-12-31,At Risk
+G-0429,EMP-247,2026,Pipeline,Qualified leads generated,count,40,39.6,99,Achieve 40 count on 'Qualified leads generated' by 31 Dec 2026,2026-12-31,On Track
+G-0430,EMP-247,2026,Campaigns,Campaigns delivered on time,%,90,94.5,105,Achieve 90% on 'Campaigns delivered on time' by 31 Dec 2026,2026-12-31,Completed
+G-0431,EMP-249,2026,Quality assurance,Test cases executed,count,150,117.0,78,Achieve 150 count on 'Test cases executed' by 31 Dec 2026,2026-12-31,On Track
+G-0432,EMP-249,2026,Defect prevention,Escaped-defect reduction,%,15,15.2,101,Achieve 15% on 'Escaped-defect reduction' by 31 Dec 2026,2026-12-31,Completed
+G-0433,EMP-251,2026,Quality assurance,Test cases executed,count,150,160.5,107,Achieve 150 count on 'Test cases executed' by 31 Dec 2026,2026-12-31,Completed
+G-0434,EMP-251,2026,Defect prevention,Escaped-defect reduction,%,15,14.1,94,Achieve 15% on 'Escaped-defect reduction' by 31 Dec 2026,2026-12-31,On Track
+G-0435,EMP-252,2026,Responsiveness,Tickets resolved within SLA,%,92,57.0,62,Achieve 92% on 'Tickets resolved within SLA' by 31 Dec 2026,2026-12-31,At Risk
+G-0436,EMP-252,2026,Satisfaction,CSAT score,%,88,63.4,72,Achieve 88% on 'CSAT score' by 31 Dec 2026,2026-12-31,On Track
+G-0437,EMP-253,2026,Pipeline,Qualified leads generated,count,40,36.4,91,Achieve 40 count on 'Qualified leads generated' by 31 Dec 2026,2026-12-31,On Track
+G-0438,EMP-253,2026,Campaigns,Campaigns delivered on time,%,90,78.3,87,Achieve 90% on 'Campaigns delivered on time' by 31 Dec 2026,2026-12-31,On Track
+G-0439,EMP-255,2026,Quality assurance,Test cases executed,count,150,94.5,63,Achieve 150 count on 'Test cases executed' by 31 Dec 2026,2026-12-31,At Risk
+G-0440,EMP-255,2026,Defect prevention,Escaped-defect reduction,%,15,9.6,64,Achieve 15% on 'Escaped-defect reduction' by 31 Dec 2026,2026-12-31,At Risk
+G-0441,EMP-256,2026,Delivery,Sprint stories delivered,%,90,94.5,105,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,Completed
+G-0442,EMP-256,2026,Quality,Peer-reviewed PRs merged,count,20,19.0,95,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0443,EMP-257,2026,Pipeline,Qualified leads generated,count,40,25.6,64,Achieve 40 count on 'Qualified leads generated' by 31 Dec 2026,2026-12-31,At Risk
+G-0444,EMP-257,2026,Campaigns,Campaigns delivered on time,%,90,42.3,47,Achieve 90% on 'Campaigns delivered on time' by 31 Dec 2026,2026-12-31,At Risk
+G-0445,EMP-258,2026,Quality assurance,Test cases executed,count,150,165.0,110,Achieve 150 count on 'Test cases executed' by 31 Dec 2026,2026-12-31,Completed
+G-0446,EMP-258,2026,Defect prevention,Escaped-defect reduction,%,15,12.3,82,Achieve 15% on 'Escaped-defect reduction' by 31 Dec 2026,2026-12-31,On Track
+G-0447,EMP-259,2026,Requirements,Requirement documents signed off,count,8,6.7,84,Achieve 8 count on 'Requirement documents signed off' by 31 Dec 2026,2026-12-31,On Track
+G-0448,EMP-259,2026,Stakeholder mgmt,Stakeholder satisfaction,%,85,74.8,88,Achieve 85% on 'Stakeholder satisfaction' by 31 Dec 2026,2026-12-31,On Track
+G-0449,EMP-260,2026,Requirements,Requirement documents signed off,count,8,6.4,80,Achieve 8 count on 'Requirement documents signed off' by 31 Dec 2026,2026-12-31,On Track
+G-0450,EMP-260,2026,Stakeholder mgmt,Stakeholder satisfaction,%,85,72.2,85,Achieve 85% on 'Stakeholder satisfaction' by 31 Dec 2026,2026-12-31,On Track
+G-0451,EMP-261,2026,Quality assurance,Test cases executed,count,150,120.0,80,Achieve 150 count on 'Test cases executed' by 31 Dec 2026,2026-12-31,On Track
+G-0452,EMP-261,2026,Defect prevention,Escaped-defect reduction,%,15,10.5,70,Achieve 15% on 'Escaped-defect reduction' by 31 Dec 2026,2026-12-31,On Track
+G-0453,EMP-262,2026,Responsiveness,Tickets resolved within SLA,%,92,77.3,84,Achieve 92% on 'Tickets resolved within SLA' by 31 Dec 2026,2026-12-31,On Track
+G-0454,EMP-262,2026,Satisfaction,CSAT score,%,88,51.9,59,Achieve 88% on 'CSAT score' by 31 Dec 2026,2026-12-31,At Risk
+G-0455,EMP-263,2026,Design delivery,Design tasks approved first time,%,80,52.0,65,Achieve 80% on 'Design tasks approved first time' by 31 Dec 2026,2026-12-31,At Risk
+G-0456,EMP-263,2026,User research,Research sessions run,count,6,3.2,53,Achieve 6 count on 'Research sessions run' by 31 Dec 2026,2026-12-31,At Risk
+G-0457,EMP-264,2026,Delivery,Sprint stories delivered,%,90,81.0,90,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0458,EMP-264,2026,Quality,Peer-reviewed PRs merged,count,20,12.4,62,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0459,EMP-265,2026,Pipeline,Qualified leads generated,count,40,35.2,88,Achieve 40 count on 'Qualified leads generated' by 31 Dec 2026,2026-12-31,On Track
+G-0460,EMP-265,2026,Campaigns,Campaigns delivered on time,%,90,99.0,110,Achieve 90% on 'Campaigns delivered on time' by 31 Dec 2026,2026-12-31,Completed
+G-0461,EMP-267,2026,Accuracy,Reconciliations completed on time,%,98,107.8,110,Achieve 98% on 'Reconciliations completed on time' by 31 Dec 2026,2026-12-31,Completed
+G-0462,EMP-267,2026,Reporting,Monthly reports on time,count,12,12.5,104,Achieve 12 count on 'Monthly reports on time' by 31 Dec 2026,2026-12-31,Completed
+G-0463,EMP-268,2026,Pipeline,Qualified leads generated,count,40,36.8,92,Achieve 40 count on 'Qualified leads generated' by 31 Dec 2026,2026-12-31,On Track
+G-0464,EMP-268,2026,Campaigns,Campaigns delivered on time,%,90,77.4,86,Achieve 90% on 'Campaigns delivered on time' by 31 Dec 2026,2026-12-31,On Track
+G-0465,EMP-269,2026,Delivery,Sprint stories delivered,%,90,37.8,42,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0466,EMP-269,2026,Quality,Peer-reviewed PRs merged,count,20,12.8,64,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0467,EMP-270,2026,Pipeline,Qualified leads generated,count,40,24.4,61,Achieve 40 count on 'Qualified leads generated' by 31 Dec 2026,2026-12-31,At Risk
+G-0468,EMP-270,2026,Campaigns,Campaigns delivered on time,%,90,54.0,60,Achieve 90% on 'Campaigns delivered on time' by 31 Dec 2026,2026-12-31,At Risk
+G-0469,EMP-271,2026,Reliability,Deployments without rollback,%,95,60.8,64,Achieve 95% on 'Deployments without rollback' by 31 Dec 2026,2026-12-31,At Risk
+G-0470,EMP-271,2026,Automation,Manual tasks automated,count,5,4.5,91,Achieve 5 count on 'Manual tasks automated' by 31 Dec 2026,2026-12-31,On Track
+G-0471,EMP-272,2026,Pipeline,Qualified leads generated,count,40,26.4,66,Achieve 40 count on 'Qualified leads generated' by 31 Dec 2026,2026-12-31,At Risk
+G-0472,EMP-272,2026,Campaigns,Campaigns delivered on time,%,90,61.2,68,Achieve 90% on 'Campaigns delivered on time' by 31 Dec 2026,2026-12-31,At Risk
+G-0473,EMP-273,2026,Delivery,Sprint stories delivered,%,90,72.9,81,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0474,EMP-273,2026,Quality,Peer-reviewed PRs merged,count,20,13.6,68,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0475,EMP-274,2026,Delivery,Sprint stories delivered,%,90,64.8,72,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0476,EMP-274,2026,Quality,Peer-reviewed PRs merged,count,20,14.6,73,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0477,EMP-275,2026,Delivery,Sprint stories delivered,%,90,46.8,52,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0478,EMP-275,2026,Quality,Peer-reviewed PRs merged,count,20,12.4,62,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0479,EMP-276,2026,Accuracy,Reconciliations completed on time,%,98,77.4,79,Achieve 98% on 'Reconciliations completed on time' by 31 Dec 2026,2026-12-31,On Track
+G-0480,EMP-276,2026,Reporting,Monthly reports on time,count,12,11.8,98,Achieve 12 count on 'Monthly reports on time' by 31 Dec 2026,2026-12-31,On Track
+G-0481,EMP-277,2026,Design delivery,Design tasks approved first time,%,80,53.6,67,Achieve 80% on 'Design tasks approved first time' by 31 Dec 2026,2026-12-31,At Risk
+G-0482,EMP-277,2026,User research,Research sessions run,count,6,2.6,44,Achieve 6 count on 'Research sessions run' by 31 Dec 2026,2026-12-31,At Risk
+G-0483,EMP-278,2026,Design delivery,Design tasks approved first time,%,80,52.0,65,Achieve 80% on 'Design tasks approved first time' by 31 Dec 2026,2026-12-31,At Risk
+G-0484,EMP-278,2026,User research,Research sessions run,count,6,5.5,91,Achieve 6 count on 'Research sessions run' by 31 Dec 2026,2026-12-31,On Track
+G-0485,EMP-279,2026,Responsiveness,Tickets resolved within SLA,%,92,68.1,74,Achieve 92% on 'Tickets resolved within SLA' by 31 Dec 2026,2026-12-31,On Track
+G-0486,EMP-279,2026,Satisfaction,CSAT score,%,88,80.1,91,Achieve 88% on 'CSAT score' by 31 Dec 2026,2026-12-31,On Track
+G-0487,EMP-280,2026,Delivery,Sprint stories delivered,%,90,66.6,74,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0488,EMP-280,2026,Quality,Peer-reviewed PRs merged,count,20,17.2,86,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0489,EMP-281,2026,Requirements,Requirement documents signed off,count,8,7.4,92,Achieve 8 count on 'Requirement documents signed off' by 31 Dec 2026,2026-12-31,On Track
+G-0490,EMP-281,2026,Stakeholder mgmt,Stakeholder satisfaction,%,85,70.5,83,Achieve 85% on 'Stakeholder satisfaction' by 31 Dec 2026,2026-12-31,On Track
+G-0491,EMP-282,2026,HR operations,HR requests closed within SLA,%,95,64.6,68,Achieve 95% on 'HR requests closed within SLA' by 31 Dec 2026,2026-12-31,At Risk
+G-0492,EMP-282,2026,Talent,Roles closed within target time,%,80,54.4,68,Achieve 80% on 'Roles closed within target time' by 31 Dec 2026,2026-12-31,At Risk
+G-0493,EMP-283,2026,Responsiveness,Tickets resolved within SLA,%,92,69.0,75,Achieve 92% on 'Tickets resolved within SLA' by 31 Dec 2026,2026-12-31,On Track
+G-0494,EMP-283,2026,Satisfaction,CSAT score,%,88,53.7,61,Achieve 88% on 'CSAT score' by 31 Dec 2026,2026-12-31,At Risk
+G-0495,EMP-285,2026,Operations,Service requests closed within SLA,%,92,83.7,91,Achieve 92% on 'Service requests closed within SLA' by 31 Dec 2026,2026-12-31,On Track
+G-0496,EMP-285,2026,Vendor mgmt,Vendor reviews completed,count,4,3.6,89,Achieve 4 count on 'Vendor reviews completed' by 31 Dec 2026,2026-12-31,On Track
+G-0497,EMP-286,2026,Responsiveness,Tickets resolved within SLA,%,92,67.2,73,Achieve 92% on 'Tickets resolved within SLA' by 31 Dec 2026,2026-12-31,On Track
+G-0498,EMP-286,2026,Satisfaction,CSAT score,%,88,72.2,82,Achieve 88% on 'CSAT score' by 31 Dec 2026,2026-12-31,On Track
+G-0499,EMP-287,2026,Operations,Service requests closed within SLA,%,92,67.2,73,Achieve 92% on 'Service requests closed within SLA' by 31 Dec 2026,2026-12-31,On Track
+G-0500,EMP-287,2026,Vendor mgmt,Vendor reviews completed,count,4,2.5,62,Achieve 4 count on 'Vendor reviews completed' by 31 Dec 2026,2026-12-31,At Risk
+G-0501,EMP-288,2026,Design delivery,Design tasks approved first time,%,80,37.6,47,Achieve 80% on 'Design tasks approved first time' by 31 Dec 2026,2026-12-31,At Risk
+G-0502,EMP-288,2026,User research,Research sessions run,count,6,3.7,61,Achieve 6 count on 'Research sessions run' by 31 Dec 2026,2026-12-31,At Risk
+G-0503,EMP-289,2026,HR operations,HR requests closed within SLA,%,95,93.1,98,Achieve 95% on 'HR requests closed within SLA' by 31 Dec 2026,2026-12-31,On Track
+G-0504,EMP-289,2026,Talent,Roles closed within target time,%,80,68.0,85,Achieve 80% on 'Roles closed within target time' by 31 Dec 2026,2026-12-31,On Track
+G-0505,EMP-290,2026,Delivery,Sprint stories delivered,%,90,71.1,79,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0506,EMP-290,2026,Quality,Peer-reviewed PRs merged,count,20,18.0,90,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0507,EMP-291,2026,Quality assurance,Test cases executed,count,150,111.0,74,Achieve 150 count on 'Test cases executed' by 31 Dec 2026,2026-12-31,On Track
+G-0508,EMP-291,2026,Defect prevention,Escaped-defect reduction,%,15,9.3,62,Achieve 15% on 'Escaped-defect reduction' by 31 Dec 2026,2026-12-31,At Risk
+G-0509,EMP-292,2026,Reliability,Deployments without rollback,%,95,66.5,70,Achieve 95% on 'Deployments without rollback' by 31 Dec 2026,2026-12-31,On Track
+G-0510,EMP-292,2026,Automation,Manual tasks automated,count,5,5.0,101,Achieve 5 count on 'Manual tasks automated' by 31 Dec 2026,2026-12-31,Completed
+G-0511,EMP-293,2026,Delivery,Sprint stories delivered,%,90,70.2,78,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0512,EMP-293,2026,Quality,Peer-reviewed PRs merged,count,20,16.4,82,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0513,EMP-294,2026,Delivery,Sprint stories delivered,%,90,97.2,108,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,Completed
+G-0514,EMP-294,2026,Quality,Peer-reviewed PRs merged,count,20,15.0,75,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0515,EMP-295,2026,Pipeline,Qualified leads generated,count,40,11.6,29,Achieve 40 count on 'Qualified leads generated' by 31 Dec 2026,2026-12-31,At Risk
+G-0516,EMP-295,2026,Campaigns,Campaigns delivered on time,%,90,45.9,51,Achieve 90% on 'Campaigns delivered on time' by 31 Dec 2026,2026-12-31,At Risk
+G-0517,EMP-296,2026,Delivery,Sprint stories delivered,%,90,69.3,77,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0518,EMP-296,2026,Quality,Peer-reviewed PRs merged,count,20,14.4,72,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0519,EMP-297,2026,Design delivery,Design tasks approved first time,%,80,55.2,69,Achieve 80% on 'Design tasks approved first time' by 31 Dec 2026,2026-12-31,At Risk
+G-0520,EMP-297,2026,User research,Research sessions run,count,6,4.0,66,Achieve 6 count on 'Research sessions run' by 31 Dec 2026,2026-12-31,At Risk
+G-0521,EMP-298,2026,Design delivery,Design tasks approved first time,%,80,52.0,65,Achieve 80% on 'Design tasks approved first time' by 31 Dec 2026,2026-12-31,At Risk
+G-0522,EMP-298,2026,User research,Research sessions run,count,6,3.3,55,Achieve 6 count on 'Research sessions run' by 31 Dec 2026,2026-12-31,At Risk
+G-0523,EMP-299,2026,HR operations,HR requests closed within SLA,%,95,84.5,89,Achieve 95% on 'HR requests closed within SLA' by 31 Dec 2026,2026-12-31,On Track
+G-0524,EMP-299,2026,Talent,Roles closed within target time,%,80,62.4,78,Achieve 80% on 'Roles closed within target time' by 31 Dec 2026,2026-12-31,On Track
+G-0525,EMP-300,2026,Design delivery,Design tasks approved first time,%,80,72.8,91,Achieve 80% on 'Design tasks approved first time' by 31 Dec 2026,2026-12-31,On Track
+G-0526,EMP-300,2026,User research,Research sessions run,count,6,5.3,89,Achieve 6 count on 'Research sessions run' by 31 Dec 2026,2026-12-31,On Track
+G-0527,EMP-301,2026,Operations,Service requests closed within SLA,%,92,73.6,80,Achieve 92% on 'Service requests closed within SLA' by 31 Dec 2026,2026-12-31,On Track
+G-0528,EMP-301,2026,Vendor mgmt,Vendor reviews completed,count,4,3.1,77,Achieve 4 count on 'Vendor reviews completed' by 31 Dec 2026,2026-12-31,On Track
+G-0529,EMP-302,2026,Design delivery,Design tasks approved first time,%,80,56.8,71,Achieve 80% on 'Design tasks approved first time' by 31 Dec 2026,2026-12-31,On Track
+G-0530,EMP-302,2026,User research,Research sessions run,count,6,4.3,71,Achieve 6 count on 'Research sessions run' by 31 Dec 2026,2026-12-31,On Track
+G-0531,EMP-303,2026,Quality assurance,Test cases executed,count,150,114.0,76,Achieve 150 count on 'Test cases executed' by 31 Dec 2026,2026-12-31,On Track
+G-0532,EMP-303,2026,Defect prevention,Escaped-defect reduction,%,15,9.6,64,Achieve 15% on 'Escaped-defect reduction' by 31 Dec 2026,2026-12-31,At Risk
+G-0533,EMP-304,2026,Delivery,Sprint stories delivered,%,90,61.2,68,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0534,EMP-304,2026,Quality,Peer-reviewed PRs merged,count,20,14.4,72,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0535,EMP-305,2026,Delivery,Sprint stories delivered,%,90,93.6,104,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,Completed
+G-0536,EMP-305,2026,Quality,Peer-reviewed PRs merged,count,20,12.6,63,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0537,EMP-306,2026,Quality assurance,Test cases executed,count,150,135.0,90,Achieve 150 count on 'Test cases executed' by 31 Dec 2026,2026-12-31,On Track
+G-0538,EMP-306,2026,Defect prevention,Escaped-defect reduction,%,15,14.6,97,Achieve 15% on 'Escaped-defect reduction' by 31 Dec 2026,2026-12-31,On Track
+G-0539,EMP-307,2026,Quality assurance,Test cases executed,count,150,130.5,87,Achieve 150 count on 'Test cases executed' by 31 Dec 2026,2026-12-31,On Track
+G-0540,EMP-307,2026,Defect prevention,Escaped-defect reduction,%,15,15.4,103,Achieve 15% on 'Escaped-defect reduction' by 31 Dec 2026,2026-12-31,Completed
+G-0541,EMP-308,2026,Quality assurance,Test cases executed,count,150,126.0,84,Achieve 150 count on 'Test cases executed' by 31 Dec 2026,2026-12-31,On Track
+G-0542,EMP-308,2026,Defect prevention,Escaped-defect reduction,%,15,12.8,85,Achieve 15% on 'Escaped-defect reduction' by 31 Dec 2026,2026-12-31,On Track
+G-0543,EMP-309,2026,Responsiveness,Tickets resolved within SLA,%,92,77.3,84,Achieve 92% on 'Tickets resolved within SLA' by 31 Dec 2026,2026-12-31,On Track
+G-0544,EMP-309,2026,Satisfaction,CSAT score,%,88,84.5,96,Achieve 88% on 'CSAT score' by 31 Dec 2026,2026-12-31,On Track
+G-0545,EMP-310,2026,Responsiveness,Tickets resolved within SLA,%,92,70.8,77,Achieve 92% on 'Tickets resolved within SLA' by 31 Dec 2026,2026-12-31,On Track
+G-0546,EMP-310,2026,Satisfaction,CSAT score,%,88,51.9,59,Achieve 88% on 'CSAT score' by 31 Dec 2026,2026-12-31,At Risk
+G-0547,EMP-311,2026,Delivery,Sprint stories delivered,%,90,56.7,63,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0548,EMP-311,2026,Quality,Peer-reviewed PRs merged,count,20,12.8,64,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0549,EMP-312,2026,Reliability,Deployments without rollback,%,95,69.3,73,Achieve 95% on 'Deployments without rollback' by 31 Dec 2026,2026-12-31,On Track
+G-0550,EMP-312,2026,Automation,Manual tasks automated,count,5,3.0,61,Achieve 5 count on 'Manual tasks automated' by 31 Dec 2026,2026-12-31,At Risk
+G-0551,EMP-313,2026,Quality assurance,Test cases executed,count,150,123.0,82,Achieve 150 count on 'Test cases executed' by 31 Dec 2026,2026-12-31,On Track
+G-0552,EMP-313,2026,Defect prevention,Escaped-defect reduction,%,15,10.9,73,Achieve 15% on 'Escaped-defect reduction' by 31 Dec 2026,2026-12-31,On Track
+G-0553,EMP-315,2026,Delivery,Sprint stories delivered,%,90,75.6,84,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0554,EMP-315,2026,Quality,Peer-reviewed PRs merged,count,20,13.8,69,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0555,EMP-316,2026,Operations,Service requests closed within SLA,%,92,59.8,65,Achieve 92% on 'Service requests closed within SLA' by 31 Dec 2026,2026-12-31,At Risk
+G-0556,EMP-316,2026,Vendor mgmt,Vendor reviews completed,count,4,1.7,42,Achieve 4 count on 'Vendor reviews completed' by 31 Dec 2026,2026-12-31,At Risk
+G-0557,EMP-317,2026,Pipeline,Qualified leads generated,count,40,28.0,70,Achieve 40 count on 'Qualified leads generated' by 31 Dec 2026,2026-12-31,On Track
+G-0558,EMP-317,2026,Campaigns,Campaigns delivered on time,%,90,63.0,70,Achieve 90% on 'Campaigns delivered on time' by 31 Dec 2026,2026-12-31,On Track
+G-0559,EMP-318,2026,Reliability,Deployments without rollback,%,95,74.1,78,Achieve 95% on 'Deployments without rollback' by 31 Dec 2026,2026-12-31,On Track
+G-0560,EMP-318,2026,Automation,Manual tasks automated,count,5,4.8,97,Achieve 5 count on 'Manual tasks automated' by 31 Dec 2026,2026-12-31,On Track
+G-0561,EMP-319,2026,Pipeline,Qualified leads generated,count,40,30.4,76,Achieve 40 count on 'Qualified leads generated' by 31 Dec 2026,2026-12-31,On Track
+G-0562,EMP-319,2026,Campaigns,Campaigns delivered on time,%,90,78.3,87,Achieve 90% on 'Campaigns delivered on time' by 31 Dec 2026,2026-12-31,On Track
+G-0563,EMP-322,2026,Delivery,Sprint stories delivered,%,90,71.1,79,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0564,EMP-322,2026,Quality,Peer-reviewed PRs merged,count,20,17.0,85,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0565,EMP-323,2026,Responsiveness,Tickets resolved within SLA,%,92,90.2,98,Achieve 92% on 'Tickets resolved within SLA' by 31 Dec 2026,2026-12-31,On Track
+G-0566,EMP-323,2026,Satisfaction,CSAT score,%,88,59.0,67,Achieve 88% on 'CSAT score' by 31 Dec 2026,2026-12-31,At Risk
+G-0567,EMP-324,2026,Responsiveness,Tickets resolved within SLA,%,92,58.0,63,Achieve 92% on 'Tickets resolved within SLA' by 31 Dec 2026,2026-12-31,At Risk
+G-0568,EMP-324,2026,Satisfaction,CSAT score,%,88,71.3,81,Achieve 88% on 'CSAT score' by 31 Dec 2026,2026-12-31,On Track
+G-0569,EMP-325,2026,Delivery,Sprint stories delivered,%,90,81.0,90,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0570,EMP-325,2026,Quality,Peer-reviewed PRs merged,count,20,18.6,93,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0571,EMP-326,2026,Operations,Service requests closed within SLA,%,92,76.4,83,Achieve 92% on 'Service requests closed within SLA' by 31 Dec 2026,2026-12-31,On Track
+G-0572,EMP-326,2026,Vendor mgmt,Vendor reviews completed,count,4,3.1,78,Achieve 4 count on 'Vendor reviews completed' by 31 Dec 2026,2026-12-31,On Track
+G-0573,EMP-327,2026,Accuracy,Reconciliations completed on time,%,98,88.2,90,Achieve 98% on 'Reconciliations completed on time' by 31 Dec 2026,2026-12-31,On Track
+G-0574,EMP-327,2026,Reporting,Monthly reports on time,count,12,6.8,57,Achieve 12 count on 'Monthly reports on time' by 31 Dec 2026,2026-12-31,At Risk
+G-0575,EMP-328,2026,Responsiveness,Tickets resolved within SLA,%,92,99.4,108,Achieve 92% on 'Tickets resolved within SLA' by 31 Dec 2026,2026-12-31,Completed
+G-0576,EMP-328,2026,Satisfaction,CSAT score,%,88,93.3,106,Achieve 88% on 'CSAT score' by 31 Dec 2026,2026-12-31,Completed
+G-0577,EMP-330,2026,Reliability,Deployments without rollback,%,95,60.8,64,Achieve 95% on 'Deployments without rollback' by 31 Dec 2026,2026-12-31,At Risk
+G-0578,EMP-330,2026,Automation,Manual tasks automated,count,5,3.6,73,Achieve 5 count on 'Manual tasks automated' by 31 Dec 2026,2026-12-31,On Track
+G-0579,EMP-331,2026,Accuracy,Reconciliations completed on time,%,98,85.3,87,Achieve 98% on 'Reconciliations completed on time' by 31 Dec 2026,2026-12-31,On Track
+G-0580,EMP-331,2026,Reporting,Monthly reports on time,count,12,12.1,101,Achieve 12 count on 'Monthly reports on time' by 31 Dec 2026,2026-12-31,Completed
+G-0581,EMP-332,2026,Delivery,Sprint stories delivered,%,90,54.9,61,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0582,EMP-332,2026,Quality,Peer-reviewed PRs merged,count,20,12.8,64,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0583,EMP-334,2026,Quality assurance,Test cases executed,count,150,82.5,55,Achieve 150 count on 'Test cases executed' by 31 Dec 2026,2026-12-31,At Risk
+G-0584,EMP-334,2026,Defect prevention,Escaped-defect reduction,%,15,15.0,100,Achieve 15% on 'Escaped-defect reduction' by 31 Dec 2026,2026-12-31,Completed
+G-0585,EMP-335,2026,Delivery,Sprint stories delivered,%,90,72.9,81,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0586,EMP-335,2026,Quality,Peer-reviewed PRs merged,count,20,17.2,86,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0587,EMP-336,2026,Delivery,Sprint stories delivered,%,90,55.8,62,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0588,EMP-336,2026,Quality,Peer-reviewed PRs merged,count,20,12.2,61,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0589,EMP-337,2026,Quality assurance,Test cases executed,count,150,162.0,108,Achieve 150 count on 'Test cases executed' by 31 Dec 2026,2026-12-31,Completed
+G-0590,EMP-337,2026,Defect prevention,Escaped-defect reduction,%,15,9.3,62,Achieve 15% on 'Escaped-defect reduction' by 31 Dec 2026,2026-12-31,At Risk
+G-0591,EMP-338,2026,Responsiveness,Tickets resolved within SLA,%,92,66.2,72,Achieve 92% on 'Tickets resolved within SLA' by 31 Dec 2026,2026-12-31,On Track
+G-0592,EMP-338,2026,Satisfaction,CSAT score,%,88,47.5,54,Achieve 88% on 'CSAT score' by 31 Dec 2026,2026-12-31,At Risk
+G-0593,EMP-339,2026,Pipeline,Qualified leads generated,count,40,28.8,72,Achieve 40 count on 'Qualified leads generated' by 31 Dec 2026,2026-12-31,On Track
+G-0594,EMP-339,2026,Campaigns,Campaigns delivered on time,%,90,62.1,69,Achieve 90% on 'Campaigns delivered on time' by 31 Dec 2026,2026-12-31,At Risk
+G-0595,EMP-340,2026,Responsiveness,Tickets resolved within SLA,%,92,58.0,63,Achieve 92% on 'Tickets resolved within SLA' by 31 Dec 2026,2026-12-31,At Risk
+G-0596,EMP-340,2026,Satisfaction,CSAT score,%,88,66.0,75,Achieve 88% on 'CSAT score' by 31 Dec 2026,2026-12-31,On Track
+G-0597,EMP-341,2026,Design delivery,Design tasks approved first time,%,80,50.4,63,Achieve 80% on 'Design tasks approved first time' by 31 Dec 2026,2026-12-31,At Risk
+G-0598,EMP-341,2026,User research,Research sessions run,count,6,5.4,90,Achieve 6 count on 'Research sessions run' by 31 Dec 2026,2026-12-31,On Track
+G-0599,EMP-342,2026,Delivery,Sprint stories delivered,%,90,64.8,72,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0600,EMP-342,2026,Quality,Peer-reviewed PRs merged,count,20,11.4,57,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0601,EMP-343,2026,Quality assurance,Test cases executed,count,150,124.5,83,Achieve 150 count on 'Test cases executed' by 31 Dec 2026,2026-12-31,On Track
+G-0602,EMP-343,2026,Defect prevention,Escaped-defect reduction,%,15,8.6,57,Achieve 15% on 'Escaped-defect reduction' by 31 Dec 2026,2026-12-31,At Risk
+G-0603,EMP-344,2026,Delivery,Sprint stories delivered,%,90,65.7,73,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0604,EMP-344,2026,Quality,Peer-reviewed PRs merged,count,20,13.6,68,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0605,EMP-345,2026,HR operations,HR requests closed within SLA,%,95,71.2,75,Achieve 95% on 'HR requests closed within SLA' by 31 Dec 2026,2026-12-31,On Track
+G-0606,EMP-345,2026,Talent,Roles closed within target time,%,80,72.8,91,Achieve 80% on 'Roles closed within target time' by 31 Dec 2026,2026-12-31,On Track
+G-0607,EMP-346,2026,Delivery,Sprint stories delivered,%,90,70.2,78,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0608,EMP-346,2026,Quality,Peer-reviewed PRs merged,count,20,11.4,57,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0609,EMP-348,2026,Delivery,Sprint stories delivered,%,90,39.6,44,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0610,EMP-348,2026,Quality,Peer-reviewed PRs merged,count,20,10.2,51,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0611,EMP-349,2026,Delivery,Sprint stories delivered,%,90,55.8,62,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0612,EMP-349,2026,Quality,Peer-reviewed PRs merged,count,20,15.6,78,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0613,EMP-350,2026,Delivery,Sprint stories delivered,%,90,83.7,93,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0614,EMP-350,2026,Quality,Peer-reviewed PRs merged,count,20,17.0,85,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0615,EMP-351,2026,Delivery,Sprint stories delivered,%,90,94.5,105,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,Completed
+G-0616,EMP-351,2026,Quality,Peer-reviewed PRs merged,count,20,15.8,79,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0617,EMP-353,2026,Delivery,Sprint stories delivered,%,90,72.9,81,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0618,EMP-353,2026,Quality,Peer-reviewed PRs merged,count,20,11.8,59,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0619,EMP-354,2026,Pipeline,Qualified leads generated,count,40,20.4,51,Achieve 40 count on 'Qualified leads generated' by 31 Dec 2026,2026-12-31,At Risk
+G-0620,EMP-354,2026,Campaigns,Campaigns delivered on time,%,90,65.7,73,Achieve 90% on 'Campaigns delivered on time' by 31 Dec 2026,2026-12-31,On Track
+G-0621,EMP-355,2026,Delivery,Sprint stories delivered,%,90,56.7,63,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0622,EMP-355,2026,Quality,Peer-reviewed PRs merged,count,20,15.2,76,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0623,EMP-356,2026,Design delivery,Design tasks approved first time,%,80,67.2,84,Achieve 80% on 'Design tasks approved first time' by 31 Dec 2026,2026-12-31,On Track
+G-0624,EMP-356,2026,User research,Research sessions run,count,6,5.1,85,Achieve 6 count on 'Research sessions run' by 31 Dec 2026,2026-12-31,On Track
+G-0625,EMP-357,2026,Reliability,Deployments without rollback,%,95,45.6,48,Achieve 95% on 'Deployments without rollback' by 31 Dec 2026,2026-12-31,At Risk
+G-0626,EMP-357,2026,Automation,Manual tasks automated,count,5,3.5,69,Achieve 5 count on 'Manual tasks automated' by 31 Dec 2026,2026-12-31,At Risk
+G-0627,EMP-358,2026,Delivery,Sprint stories delivered,%,90,53.1,59,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0628,EMP-358,2026,Quality,Peer-reviewed PRs merged,count,20,13.2,66,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0629,EMP-359,2026,Requirements,Requirement documents signed off,count,8,4.9,61,Achieve 8 count on 'Requirement documents signed off' by 31 Dec 2026,2026-12-31,At Risk
+G-0630,EMP-359,2026,Stakeholder mgmt,Stakeholder satisfaction,%,85,62.0,73,Achieve 85% on 'Stakeholder satisfaction' by 31 Dec 2026,2026-12-31,On Track
+G-0631,EMP-361,2026,Pipeline,Qualified leads generated,count,40,38.0,95,Achieve 40 count on 'Qualified leads generated' by 31 Dec 2026,2026-12-31,On Track
+G-0632,EMP-361,2026,Campaigns,Campaigns delivered on time,%,90,83.7,93,Achieve 90% on 'Campaigns delivered on time' by 31 Dec 2026,2026-12-31,On Track
+G-0633,EMP-362,2026,Delivery,Sprint stories delivered,%,90,43.2,48,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0634,EMP-362,2026,Quality,Peer-reviewed PRs merged,count,20,10.2,51,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0635,EMP-363,2026,Quality assurance,Test cases executed,count,150,105.0,70,Achieve 150 count on 'Test cases executed' by 31 Dec 2026,2026-12-31,On Track
+G-0636,EMP-363,2026,Defect prevention,Escaped-defect reduction,%,15,11.1,74,Achieve 15% on 'Escaped-defect reduction' by 31 Dec 2026,2026-12-31,On Track
+G-0637,EMP-365,2026,Accuracy,Reconciliations completed on time,%,98,74.5,76,Achieve 98% on 'Reconciliations completed on time' by 31 Dec 2026,2026-12-31,On Track
+G-0638,EMP-365,2026,Reporting,Monthly reports on time,count,12,10.9,91,Achieve 12 count on 'Monthly reports on time' by 31 Dec 2026,2026-12-31,On Track
+G-0639,EMP-366,2026,Quality assurance,Test cases executed,count,150,150.0,100,Achieve 150 count on 'Test cases executed' by 31 Dec 2026,2026-12-31,Completed
+G-0640,EMP-366,2026,Defect prevention,Escaped-defect reduction,%,15,12.4,83,Achieve 15% on 'Escaped-defect reduction' by 31 Dec 2026,2026-12-31,On Track
+G-0641,EMP-367,2026,Delivery,Sprint stories delivered,%,90,63.0,70,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0642,EMP-367,2026,Quality,Peer-reviewed PRs merged,count,20,13.8,69,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0643,EMP-369,2026,Requirements,Requirement documents signed off,count,8,6.2,77,Achieve 8 count on 'Requirement documents signed off' by 31 Dec 2026,2026-12-31,On Track
+G-0644,EMP-369,2026,Stakeholder mgmt,Stakeholder satisfaction,%,85,48.5,57,Achieve 85% on 'Stakeholder satisfaction' by 31 Dec 2026,2026-12-31,At Risk
+G-0645,EMP-370,2026,Requirements,Requirement documents signed off,count,8,6.2,77,Achieve 8 count on 'Requirement documents signed off' by 31 Dec 2026,2026-12-31,On Track
+G-0646,EMP-370,2026,Stakeholder mgmt,Stakeholder satisfaction,%,85,62.0,73,Achieve 85% on 'Stakeholder satisfaction' by 31 Dec 2026,2026-12-31,On Track
+G-0647,EMP-372,2026,Responsiveness,Tickets resolved within SLA,%,92,60.7,66,Achieve 92% on 'Tickets resolved within SLA' by 31 Dec 2026,2026-12-31,At Risk
+G-0648,EMP-372,2026,Satisfaction,CSAT score,%,88,75.7,86,Achieve 88% on 'CSAT score' by 31 Dec 2026,2026-12-31,On Track
+G-0649,EMP-373,2026,Delivery,Sprint stories delivered,%,90,72.0,80,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0650,EMP-373,2026,Quality,Peer-reviewed PRs merged,count,20,16.4,82,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0651,EMP-374,2026,Delivery,Sprint stories delivered,%,90,85.5,95,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0652,EMP-374,2026,Quality,Peer-reviewed PRs merged,count,20,19.0,95,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0653,EMP-375,2026,Delivery,Sprint stories delivered,%,90,36.9,41,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0654,EMP-375,2026,Quality,Peer-reviewed PRs merged,count,20,13.6,68,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0655,EMP-376,2026,Accuracy,Reconciliations completed on time,%,98,76.4,78,Achieve 98% on 'Reconciliations completed on time' by 31 Dec 2026,2026-12-31,On Track
+G-0656,EMP-376,2026,Reporting,Monthly reports on time,count,12,8.4,70,Achieve 12 count on 'Monthly reports on time' by 31 Dec 2026,2026-12-31,On Track
+G-0657,EMP-378,2026,Delivery,Sprint stories delivered,%,90,70.2,78,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0658,EMP-378,2026,Quality,Peer-reviewed PRs merged,count,20,10.8,54,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0659,EMP-379,2026,Responsiveness,Tickets resolved within SLA,%,92,91.1,99,Achieve 92% on 'Tickets resolved within SLA' by 31 Dec 2026,2026-12-31,On Track
+G-0660,EMP-379,2026,Satisfaction,CSAT score,%,88,77.4,88,Achieve 88% on 'CSAT score' by 31 Dec 2026,2026-12-31,On Track
+G-0661,EMP-380,2026,Design delivery,Design tasks approved first time,%,80,55.2,69,Achieve 80% on 'Design tasks approved first time' by 31 Dec 2026,2026-12-31,At Risk
+G-0662,EMP-380,2026,User research,Research sessions run,count,6,4.3,72,Achieve 6 count on 'Research sessions run' by 31 Dec 2026,2026-12-31,On Track
+G-0663,EMP-381,2026,Delivery,Sprint stories delivered,%,90,55.8,62,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0664,EMP-381,2026,Quality,Peer-reviewed PRs merged,count,20,15.8,79,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0665,EMP-382,2026,Delivery,Sprint stories delivered,%,90,54.9,61,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0666,EMP-382,2026,Quality,Peer-reviewed PRs merged,count,20,10.2,51,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0667,EMP-383,2026,Delivery,Sprint stories delivered,%,90,72.9,81,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0668,EMP-383,2026,Quality,Peer-reviewed PRs merged,count,20,17.4,87,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0669,EMP-384,2026,Requirements,Requirement documents signed off,count,8,6.6,83,Achieve 8 count on 'Requirement documents signed off' by 31 Dec 2026,2026-12-31,On Track
+G-0670,EMP-384,2026,Stakeholder mgmt,Stakeholder satisfaction,%,85,68.0,80,Achieve 85% on 'Stakeholder satisfaction' by 31 Dec 2026,2026-12-31,On Track
+G-0671,EMP-385,2026,Quality assurance,Test cases executed,count,150,150.0,100,Achieve 150 count on 'Test cases executed' by 31 Dec 2026,2026-12-31,Completed
+G-0672,EMP-385,2026,Defect prevention,Escaped-defect reduction,%,15,14.1,94,Achieve 15% on 'Escaped-defect reduction' by 31 Dec 2026,2026-12-31,On Track
+G-0673,EMP-386,2026,Pipeline,Qualified leads generated,count,40,16.0,40,Achieve 40 count on 'Qualified leads generated' by 31 Dec 2026,2026-12-31,At Risk
+G-0674,EMP-386,2026,Campaigns,Campaigns delivered on time,%,90,40.5,45,Achieve 90% on 'Campaigns delivered on time' by 31 Dec 2026,2026-12-31,At Risk
+G-0675,EMP-387,2026,Operations,Service requests closed within SLA,%,92,82.8,90,Achieve 92% on 'Service requests closed within SLA' by 31 Dec 2026,2026-12-31,On Track
+G-0676,EMP-387,2026,Vendor mgmt,Vendor reviews completed,count,4,3.8,96,Achieve 4 count on 'Vendor reviews completed' by 31 Dec 2026,2026-12-31,On Track
+G-0677,EMP-388,2026,Delivery,Sprint stories delivered,%,90,76.5,85,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0678,EMP-388,2026,Quality,Peer-reviewed PRs merged,count,20,17.4,87,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0679,EMP-389,2026,Delivery,Sprint stories delivered,%,90,68.4,76,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0680,EMP-389,2026,Quality,Peer-reviewed PRs merged,count,20,20.4,102,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,Completed
+G-0681,EMP-390,2026,Quality assurance,Test cases executed,count,150,79.5,53,Achieve 150 count on 'Test cases executed' by 31 Dec 2026,2026-12-31,At Risk
+G-0682,EMP-390,2026,Defect prevention,Escaped-defect reduction,%,15,12.4,83,Achieve 15% on 'Escaped-defect reduction' by 31 Dec 2026,2026-12-31,On Track
+G-0683,EMP-391,2026,Quality assurance,Test cases executed,count,150,124.5,83,Achieve 150 count on 'Test cases executed' by 31 Dec 2026,2026-12-31,On Track
+G-0684,EMP-391,2026,Defect prevention,Escaped-defect reduction,%,15,13.7,91,Achieve 15% on 'Escaped-defect reduction' by 31 Dec 2026,2026-12-31,On Track
+G-0685,EMP-392,2026,Design delivery,Design tasks approved first time,%,80,88.0,110,Achieve 80% on 'Design tasks approved first time' by 31 Dec 2026,2026-12-31,Completed
+G-0686,EMP-392,2026,User research,Research sessions run,count,6,5.0,83,Achieve 6 count on 'Research sessions run' by 31 Dec 2026,2026-12-31,On Track
+G-0687,EMP-393,2026,Delivery,Sprint stories delivered,%,90,70.2,78,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0688,EMP-393,2026,Quality,Peer-reviewed PRs merged,count,20,13.4,67,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0689,EMP-394,2026,Delivery,Sprint stories delivered,%,90,87.3,97,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0690,EMP-394,2026,Quality,Peer-reviewed PRs merged,count,20,13.0,65,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0691,EMP-395,2026,Pipeline,Qualified leads generated,count,40,36.8,92,Achieve 40 count on 'Qualified leads generated' by 31 Dec 2026,2026-12-31,On Track
+G-0692,EMP-395,2026,Campaigns,Campaigns delivered on time,%,90,72.9,81,Achieve 90% on 'Campaigns delivered on time' by 31 Dec 2026,2026-12-31,On Track
+G-0693,EMP-396,2026,Requirements,Requirement documents signed off,count,8,6.4,80,Achieve 8 count on 'Requirement documents signed off' by 31 Dec 2026,2026-12-31,On Track
+G-0694,EMP-396,2026,Stakeholder mgmt,Stakeholder satisfaction,%,85,55.2,65,Achieve 85% on 'Stakeholder satisfaction' by 31 Dec 2026,2026-12-31,At Risk
+G-0695,EMP-397,2026,Requirements,Requirement documents signed off,count,8,6.7,84,Achieve 8 count on 'Requirement documents signed off' by 31 Dec 2026,2026-12-31,On Track
+G-0696,EMP-397,2026,Stakeholder mgmt,Stakeholder satisfaction,%,85,54.4,64,Achieve 85% on 'Stakeholder satisfaction' by 31 Dec 2026,2026-12-31,At Risk
+G-0697,EMP-398,2026,Requirements,Requirement documents signed off,count,8,5.9,74,Achieve 8 count on 'Requirement documents signed off' by 31 Dec 2026,2026-12-31,On Track
+G-0698,EMP-398,2026,Stakeholder mgmt,Stakeholder satisfaction,%,85,88.4,104,Achieve 85% on 'Stakeholder satisfaction' by 31 Dec 2026,2026-12-31,Completed
+G-0699,EMP-399,2026,Delivery,Sprint stories delivered,%,90,59.4,66,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0700,EMP-399,2026,Quality,Peer-reviewed PRs merged,count,20,15.4,77,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0701,EMP-401,2026,Pipeline,Qualified leads generated,count,40,30.4,76,Achieve 40 count on 'Qualified leads generated' by 31 Dec 2026,2026-12-31,On Track
+G-0702,EMP-401,2026,Campaigns,Campaigns delivered on time,%,90,63.9,71,Achieve 90% on 'Campaigns delivered on time' by 31 Dec 2026,2026-12-31,On Track
+G-0703,EMP-402,2026,Delivery,Sprint stories delivered,%,90,42.3,47,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0704,EMP-402,2026,Quality,Peer-reviewed PRs merged,count,20,16.4,82,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0705,EMP-403,2026,Operations,Service requests closed within SLA,%,92,59.8,65,Achieve 92% on 'Service requests closed within SLA' by 31 Dec 2026,2026-12-31,At Risk
+G-0706,EMP-403,2026,Vendor mgmt,Vendor reviews completed,count,4,2.5,63,Achieve 4 count on 'Vendor reviews completed' by 31 Dec 2026,2026-12-31,At Risk
+G-0707,EMP-405,2026,Delivery,Sprint stories delivered,%,90,87.3,97,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0708,EMP-405,2026,Quality,Peer-reviewed PRs merged,count,20,15.8,79,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0709,EMP-406,2026,Responsiveness,Tickets resolved within SLA,%,92,82.8,90,Achieve 92% on 'Tickets resolved within SLA' by 31 Dec 2026,2026-12-31,On Track
+G-0710,EMP-406,2026,Satisfaction,CSAT score,%,88,62.5,71,Achieve 88% on 'CSAT score' by 31 Dec 2026,2026-12-31,On Track
+G-0711,EMP-407,2026,Delivery,Sprint stories delivered,%,90,68.4,76,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0712,EMP-407,2026,Quality,Peer-reviewed PRs merged,count,20,16.2,81,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0713,EMP-409,2026,Delivery,Sprint stories delivered,%,90,70.2,78,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0714,EMP-409,2026,Quality,Peer-reviewed PRs merged,count,20,11.2,56,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0715,EMP-412,2026,Requirements,Requirement documents signed off,count,8,6.8,85,Achieve 8 count on 'Requirement documents signed off' by 31 Dec 2026,2026-12-31,On Track
+G-0716,EMP-412,2026,Stakeholder mgmt,Stakeholder satisfaction,%,85,67.2,79,Achieve 85% on 'Stakeholder satisfaction' by 31 Dec 2026,2026-12-31,On Track
+G-0717,EMP-413,2026,Quality assurance,Test cases executed,count,150,99.0,66,Achieve 150 count on 'Test cases executed' by 31 Dec 2026,2026-12-31,At Risk
+G-0718,EMP-413,2026,Defect prevention,Escaped-defect reduction,%,15,8.7,58,Achieve 15% on 'Escaped-defect reduction' by 31 Dec 2026,2026-12-31,At Risk
+G-0719,EMP-414,2026,Delivery,Sprint stories delivered,%,90,46.8,52,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0720,EMP-414,2026,Quality,Peer-reviewed PRs merged,count,20,14.6,73,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0721,EMP-415,2026,Delivery,Sprint stories delivered,%,90,66.6,74,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0722,EMP-415,2026,Quality,Peer-reviewed PRs merged,count,20,19.4,97,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0723,EMP-416,2026,Delivery,Sprint stories delivered,%,90,67.5,75,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0724,EMP-416,2026,Quality,Peer-reviewed PRs merged,count,20,14.6,73,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0725,EMP-418,2026,Delivery,Sprint stories delivered,%,90,96.3,107,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,Completed
+G-0726,EMP-418,2026,Quality,Peer-reviewed PRs merged,count,20,19.2,96,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0727,EMP-419,2026,Reliability,Deployments without rollback,%,95,67.5,71,Achieve 95% on 'Deployments without rollback' by 31 Dec 2026,2026-12-31,On Track
+G-0728,EMP-419,2026,Automation,Manual tasks automated,count,5,4.1,82,Achieve 5 count on 'Manual tasks automated' by 31 Dec 2026,2026-12-31,On Track
+G-0729,EMP-420,2026,Reliability,Deployments without rollback,%,95,58.0,61,Achieve 95% on 'Deployments without rollback' by 31 Dec 2026,2026-12-31,At Risk
+G-0730,EMP-420,2026,Automation,Manual tasks automated,count,5,3.0,61,Achieve 5 count on 'Manual tasks automated' by 31 Dec 2026,2026-12-31,At Risk
+G-0731,EMP-421,2026,Delivery,Sprint stories delivered,%,90,79.2,88,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0732,EMP-421,2026,Quality,Peer-reviewed PRs merged,count,20,13.0,65,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0733,EMP-422,2026,Delivery,Sprint stories delivered,%,90,76.5,85,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0734,EMP-422,2026,Quality,Peer-reviewed PRs merged,count,20,16.4,82,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0735,EMP-423,2026,Design delivery,Design tasks approved first time,%,80,63.2,79,Achieve 80% on 'Design tasks approved first time' by 31 Dec 2026,2026-12-31,On Track
+G-0736,EMP-423,2026,User research,Research sessions run,count,6,4.6,76,Achieve 6 count on 'Research sessions run' by 31 Dec 2026,2026-12-31,On Track
+G-0737,EMP-424,2026,Delivery,Sprint stories delivered,%,90,46.8,52,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0738,EMP-424,2026,Quality,Peer-reviewed PRs merged,count,20,13.4,67,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0739,EMP-425,2026,Design delivery,Design tasks approved first time,%,80,56.8,71,Achieve 80% on 'Design tasks approved first time' by 31 Dec 2026,2026-12-31,On Track
+G-0740,EMP-425,2026,User research,Research sessions run,count,6,4.6,77,Achieve 6 count on 'Research sessions run' by 31 Dec 2026,2026-12-31,On Track
+G-0741,EMP-426,2026,Design delivery,Design tasks approved first time,%,80,58.4,73,Achieve 80% on 'Design tasks approved first time' by 31 Dec 2026,2026-12-31,On Track
+G-0742,EMP-426,2026,User research,Research sessions run,count,6,4.9,82,Achieve 6 count on 'Research sessions run' by 31 Dec 2026,2026-12-31,On Track
+G-0743,EMP-427,2026,Accuracy,Reconciliations completed on time,%,98,63.7,65,Achieve 98% on 'Reconciliations completed on time' by 31 Dec 2026,2026-12-31,At Risk
+G-0744,EMP-427,2026,Reporting,Monthly reports on time,count,12,10.7,89,Achieve 12 count on 'Monthly reports on time' by 31 Dec 2026,2026-12-31,On Track
+G-0745,EMP-428,2026,Responsiveness,Tickets resolved within SLA,%,92,90.2,98,Achieve 92% on 'Tickets resolved within SLA' by 31 Dec 2026,2026-12-31,On Track
+G-0746,EMP-428,2026,Satisfaction,CSAT score,%,88,73.9,84,Achieve 88% on 'CSAT score' by 31 Dec 2026,2026-12-31,On Track
+G-0747,EMP-429,2026,Delivery,Sprint stories delivered,%,90,76.5,85,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0748,EMP-429,2026,Quality,Peer-reviewed PRs merged,count,20,9.6,48,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0749,EMP-430,2026,Quality assurance,Test cases executed,count,150,78.0,52,Achieve 150 count on 'Test cases executed' by 31 Dec 2026,2026-12-31,At Risk
+G-0750,EMP-430,2026,Defect prevention,Escaped-defect reduction,%,15,9.9,66,Achieve 15% on 'Escaped-defect reduction' by 31 Dec 2026,2026-12-31,At Risk
+G-0751,EMP-431,2026,Requirements,Requirement documents signed off,count,8,7.4,93,Achieve 8 count on 'Requirement documents signed off' by 31 Dec 2026,2026-12-31,On Track
+G-0752,EMP-431,2026,Stakeholder mgmt,Stakeholder satisfaction,%,85,76.5,90,Achieve 85% on 'Stakeholder satisfaction' by 31 Dec 2026,2026-12-31,On Track
+G-0753,EMP-433,2026,Requirements,Requirement documents signed off,count,8,4.5,56,Achieve 8 count on 'Requirement documents signed off' by 31 Dec 2026,2026-12-31,At Risk
+G-0754,EMP-433,2026,Stakeholder mgmt,Stakeholder satisfaction,%,85,75.7,89,Achieve 85% on 'Stakeholder satisfaction' by 31 Dec 2026,2026-12-31,On Track
+G-0755,EMP-434,2026,Responsiveness,Tickets resolved within SLA,%,92,81.0,88,Achieve 92% on 'Tickets resolved within SLA' by 31 Dec 2026,2026-12-31,On Track
+G-0756,EMP-434,2026,Satisfaction,CSAT score,%,88,68.6,78,Achieve 88% on 'CSAT score' by 31 Dec 2026,2026-12-31,On Track
+G-0757,EMP-435,2026,Delivery,Sprint stories delivered,%,90,78.3,87,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0758,EMP-435,2026,Quality,Peer-reviewed PRs merged,count,20,15.2,76,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0759,EMP-436,2026,Delivery,Sprint stories delivered,%,90,77.4,86,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0760,EMP-436,2026,Quality,Peer-reviewed PRs merged,count,20,19.4,97,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0761,EMP-437,2026,Responsiveness,Tickets resolved within SLA,%,92,94.8,103,Achieve 92% on 'Tickets resolved within SLA' by 31 Dec 2026,2026-12-31,Completed
+G-0762,EMP-437,2026,Satisfaction,CSAT score,%,88,64.2,73,Achieve 88% on 'CSAT score' by 31 Dec 2026,2026-12-31,On Track
+G-0763,EMP-438,2026,Design delivery,Design tasks approved first time,%,80,68.0,85,Achieve 80% on 'Design tasks approved first time' by 31 Dec 2026,2026-12-31,On Track
+G-0764,EMP-438,2026,User research,Research sessions run,count,6,6.2,104,Achieve 6 count on 'Research sessions run' by 31 Dec 2026,2026-12-31,Completed
+G-0765,EMP-439,2026,Pipeline,Qualified leads generated,count,40,44.0,110,Achieve 40 count on 'Qualified leads generated' by 31 Dec 2026,2026-12-31,Completed
+G-0766,EMP-439,2026,Campaigns,Campaigns delivered on time,%,90,77.4,86,Achieve 90% on 'Campaigns delivered on time' by 31 Dec 2026,2026-12-31,On Track
+G-0767,EMP-440,2026,Operations,Service requests closed within SLA,%,92,71.8,78,Achieve 92% on 'Service requests closed within SLA' by 31 Dec 2026,2026-12-31,On Track
+G-0768,EMP-440,2026,Vendor mgmt,Vendor reviews completed,count,4,3.0,75,Achieve 4 count on 'Vendor reviews completed' by 31 Dec 2026,2026-12-31,On Track
+G-0769,EMP-441,2026,Reliability,Deployments without rollback,%,95,57.0,60,Achieve 95% on 'Deployments without rollback' by 31 Dec 2026,2026-12-31,At Risk
+G-0770,EMP-441,2026,Automation,Manual tasks automated,count,5,3.6,73,Achieve 5 count on 'Manual tasks automated' by 31 Dec 2026,2026-12-31,On Track
+G-0771,EMP-443,2026,Delivery,Sprint stories delivered,%,90,50.4,56,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0772,EMP-443,2026,Quality,Peer-reviewed PRs merged,count,20,15.8,79,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0773,EMP-444,2026,Design delivery,Design tasks approved first time,%,80,67.2,84,Achieve 80% on 'Design tasks approved first time' by 31 Dec 2026,2026-12-31,On Track
+G-0774,EMP-444,2026,User research,Research sessions run,count,6,6.6,110,Achieve 6 count on 'Research sessions run' by 31 Dec 2026,2026-12-31,Completed
+G-0775,EMP-445,2026,Responsiveness,Tickets resolved within SLA,%,92,68.1,74,Achieve 92% on 'Tickets resolved within SLA' by 31 Dec 2026,2026-12-31,On Track
+G-0776,EMP-445,2026,Satisfaction,CSAT score,%,88,60.7,69,Achieve 88% on 'CSAT score' by 31 Dec 2026,2026-12-31,At Risk
+G-0777,EMP-446,2026,Delivery,Sprint stories delivered,%,90,74.7,83,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0778,EMP-446,2026,Quality,Peer-reviewed PRs merged,count,20,14.4,72,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0779,EMP-447,2026,Delivery,Sprint stories delivered,%,90,51.3,57,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0780,EMP-447,2026,Quality,Peer-reviewed PRs merged,count,20,15.2,76,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0781,EMP-448,2026,Quality assurance,Test cases executed,count,150,100.5,67,Achieve 150 count on 'Test cases executed' by 31 Dec 2026,2026-12-31,At Risk
+G-0782,EMP-448,2026,Defect prevention,Escaped-defect reduction,%,15,7.7,51,Achieve 15% on 'Escaped-defect reduction' by 31 Dec 2026,2026-12-31,At Risk
+G-0783,EMP-449,2026,Delivery,Sprint stories delivered,%,90,56.7,63,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0784,EMP-449,2026,Quality,Peer-reviewed PRs merged,count,20,7.8,39,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0785,EMP-450,2026,Delivery,Sprint stories delivered,%,90,40.5,45,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0786,EMP-450,2026,Quality,Peer-reviewed PRs merged,count,20,10.4,52,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0787,EMP-452,2026,Pipeline,Qualified leads generated,count,40,30.8,77,Achieve 40 count on 'Qualified leads generated' by 31 Dec 2026,2026-12-31,On Track
+G-0788,EMP-452,2026,Campaigns,Campaigns delivered on time,%,90,63.9,71,Achieve 90% on 'Campaigns delivered on time' by 31 Dec 2026,2026-12-31,On Track
+G-0789,EMP-453,2026,Delivery,Sprint stories delivered,%,90,87.3,97,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0790,EMP-453,2026,Quality,Peer-reviewed PRs merged,count,20,17.8,89,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0791,EMP-454,2026,Requirements,Requirement documents signed off,count,8,5.0,63,Achieve 8 count on 'Requirement documents signed off' by 31 Dec 2026,2026-12-31,At Risk
+G-0792,EMP-454,2026,Stakeholder mgmt,Stakeholder satisfaction,%,85,53.5,63,Achieve 85% on 'Stakeholder satisfaction' by 31 Dec 2026,2026-12-31,At Risk
+G-0793,EMP-455,2026,Delivery,Sprint stories delivered,%,90,48.6,54,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0794,EMP-455,2026,Quality,Peer-reviewed PRs merged,count,20,13.6,68,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0795,EMP-456,2026,Delivery,Sprint stories delivered,%,90,75.6,84,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0796,EMP-456,2026,Quality,Peer-reviewed PRs merged,count,20,15.8,79,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0797,EMP-457,2026,HR operations,HR requests closed within SLA,%,95,97.8,103,Achieve 95% on 'HR requests closed within SLA' by 31 Dec 2026,2026-12-31,Completed
+G-0798,EMP-457,2026,Talent,Roles closed within target time,%,80,57.6,72,Achieve 80% on 'Roles closed within target time' by 31 Dec 2026,2026-12-31,On Track
+G-0799,EMP-458,2026,Requirements,Requirement documents signed off,count,8,6.2,78,Achieve 8 count on 'Requirement documents signed off' by 31 Dec 2026,2026-12-31,On Track
+G-0800,EMP-458,2026,Stakeholder mgmt,Stakeholder satisfaction,%,85,64.6,76,Achieve 85% on 'Stakeholder satisfaction' by 31 Dec 2026,2026-12-31,On Track
+G-0801,EMP-459,2026,Delivery,Sprint stories delivered,%,90,68.4,76,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0802,EMP-459,2026,Quality,Peer-reviewed PRs merged,count,20,19.2,96,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0803,EMP-460,2026,Delivery,Sprint stories delivered,%,90,54.0,60,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0804,EMP-460,2026,Quality,Peer-reviewed PRs merged,count,20,12.4,62,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0805,EMP-461,2026,Delivery,Sprint stories delivered,%,90,50.4,56,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0806,EMP-461,2026,Quality,Peer-reviewed PRs merged,count,20,10.2,51,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0807,EMP-462,2026,Quality assurance,Test cases executed,count,150,111.0,74,Achieve 150 count on 'Test cases executed' by 31 Dec 2026,2026-12-31,On Track
+G-0808,EMP-462,2026,Defect prevention,Escaped-defect reduction,%,15,13.5,90,Achieve 15% on 'Escaped-defect reduction' by 31 Dec 2026,2026-12-31,On Track
+G-0809,EMP-463,2026,Delivery,Sprint stories delivered,%,90,70.2,78,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0810,EMP-463,2026,Quality,Peer-reviewed PRs merged,count,20,14.0,70,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0811,EMP-464,2026,Reliability,Deployments without rollback,%,95,101.7,107,Achieve 95% on 'Deployments without rollback' by 31 Dec 2026,2026-12-31,Completed
+G-0812,EMP-464,2026,Automation,Manual tasks automated,count,5,4.9,98,Achieve 5 count on 'Manual tasks automated' by 31 Dec 2026,2026-12-31,On Track
+G-0813,EMP-467,2026,Delivery,Sprint stories delivered,%,90,93.6,104,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,Completed
+G-0814,EMP-467,2026,Quality,Peer-reviewed PRs merged,count,20,22.0,110,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,Completed
+G-0815,EMP-468,2026,Responsiveness,Tickets resolved within SLA,%,92,65.3,71,Achieve 92% on 'Tickets resolved within SLA' by 31 Dec 2026,2026-12-31,On Track
+G-0816,EMP-468,2026,Satisfaction,CSAT score,%,88,64.2,73,Achieve 88% on 'CSAT score' by 31 Dec 2026,2026-12-31,On Track
+G-0817,EMP-469,2026,Accuracy,Reconciliations completed on time,%,98,57.8,59,Achieve 98% on 'Reconciliations completed on time' by 31 Dec 2026,2026-12-31,At Risk
+G-0818,EMP-469,2026,Reporting,Monthly reports on time,count,12,9.4,78,Achieve 12 count on 'Monthly reports on time' by 31 Dec 2026,2026-12-31,On Track
+G-0819,EMP-470,2026,Operations,Service requests closed within SLA,%,92,55.2,60,Achieve 92% on 'Service requests closed within SLA' by 31 Dec 2026,2026-12-31,At Risk
+G-0820,EMP-470,2026,Vendor mgmt,Vendor reviews completed,count,4,2.1,52,Achieve 4 count on 'Vendor reviews completed' by 31 Dec 2026,2026-12-31,At Risk
+G-0821,EMP-471,2026,Delivery,Sprint stories delivered,%,90,60.3,67,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0822,EMP-471,2026,Quality,Peer-reviewed PRs merged,count,20,10.0,50,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0823,EMP-472,2026,Pipeline,Qualified leads generated,count,40,26.4,66,Achieve 40 count on 'Qualified leads generated' by 31 Dec 2026,2026-12-31,At Risk
+G-0824,EMP-472,2026,Campaigns,Campaigns delivered on time,%,90,57.6,64,Achieve 90% on 'Campaigns delivered on time' by 31 Dec 2026,2026-12-31,At Risk
+G-0825,EMP-473,2026,Delivery,Sprint stories delivered,%,90,51.3,57,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0826,EMP-473,2026,Quality,Peer-reviewed PRs merged,count,20,13.2,66,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0827,EMP-474,2026,Delivery,Sprint stories delivered,%,90,37.8,42,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0828,EMP-474,2026,Quality,Peer-reviewed PRs merged,count,20,12.2,61,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0829,EMP-476,2026,Delivery,Sprint stories delivered,%,90,48.6,54,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0830,EMP-476,2026,Quality,Peer-reviewed PRs merged,count,20,18.8,94,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,On Track
+G-0831,EMP-477,2026,Requirements,Requirement documents signed off,count,8,4.9,61,Achieve 8 count on 'Requirement documents signed off' by 31 Dec 2026,2026-12-31,At Risk
+G-0832,EMP-477,2026,Stakeholder mgmt,Stakeholder satisfaction,%,85,44.2,52,Achieve 85% on 'Stakeholder satisfaction' by 31 Dec 2026,2026-12-31,At Risk
+G-0833,EMP-478,2026,Design delivery,Design tasks approved first time,%,80,34.4,43,Achieve 80% on 'Design tasks approved first time' by 31 Dec 2026,2026-12-31,At Risk
+G-0834,EMP-478,2026,User research,Research sessions run,count,6,4.5,75,Achieve 6 count on 'Research sessions run' by 31 Dec 2026,2026-12-31,On Track
+G-0835,EMP-479,2026,Delivery,Sprint stories delivered,%,90,49.5,55,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0836,EMP-479,2026,Quality,Peer-reviewed PRs merged,count,20,10.0,50,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0837,EMP-480,2026,Reliability,Deployments without rollback,%,95,60.8,64,Achieve 95% on 'Deployments without rollback' by 31 Dec 2026,2026-12-31,At Risk
+G-0838,EMP-480,2026,Automation,Manual tasks automated,count,5,3.4,67,Achieve 5 count on 'Manual tasks automated' by 31 Dec 2026,2026-12-31,At Risk
+G-0839,EMP-481,2026,Delivery,Sprint stories delivered,%,90,60.3,67,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0840,EMP-481,2026,Quality,Peer-reviewed PRs merged,count,20,12.0,60,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0841,EMP-482,2026,Delivery,Sprint stories delivered,%,90,54.9,61,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0842,EMP-482,2026,Quality,Peer-reviewed PRs merged,count,20,12.4,62,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0843,EMP-483,2026,Quality assurance,Test cases executed,count,150,96.0,64,Achieve 150 count on 'Test cases executed' by 31 Dec 2026,2026-12-31,At Risk
+G-0844,EMP-483,2026,Defect prevention,Escaped-defect reduction,%,15,9.8,65,Achieve 15% on 'Escaped-defect reduction' by 31 Dec 2026,2026-12-31,At Risk
+G-0845,EMP-484,2026,Requirements,Requirement documents signed off,count,8,5.8,73,Achieve 8 count on 'Requirement documents signed off' by 31 Dec 2026,2026-12-31,On Track
+G-0846,EMP-484,2026,Stakeholder mgmt,Stakeholder satisfaction,%,85,51.0,60,Achieve 85% on 'Stakeholder satisfaction' by 31 Dec 2026,2026-12-31,At Risk
+G-0847,EMP-485,2026,Delivery,Sprint stories delivered,%,90,45.0,50,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0848,EMP-485,2026,Quality,Peer-reviewed PRs merged,count,20,11.6,58,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0849,EMP-486,2026,HR operations,HR requests closed within SLA,%,95,65.5,69,Achieve 95% on 'HR requests closed within SLA' by 31 Dec 2026,2026-12-31,At Risk
+G-0850,EMP-486,2026,Talent,Roles closed within target time,%,80,30.4,38,Achieve 80% on 'Roles closed within target time' by 31 Dec 2026,2026-12-31,At Risk
+G-0851,EMP-487,2026,Accuracy,Reconciliations completed on time,%,98,37.2,38,Achieve 98% on 'Reconciliations completed on time' by 31 Dec 2026,2026-12-31,At Risk
+G-0852,EMP-487,2026,Reporting,Monthly reports on time,count,12,8.5,71,Achieve 12 count on 'Monthly reports on time' by 31 Dec 2026,2026-12-31,On Track
+G-0853,EMP-489,2026,Pipeline,Qualified leads generated,count,40,31.2,78,Achieve 40 count on 'Qualified leads generated' by 31 Dec 2026,2026-12-31,On Track
+G-0854,EMP-489,2026,Campaigns,Campaigns delivered on time,%,90,39.6,44,Achieve 90% on 'Campaigns delivered on time' by 31 Dec 2026,2026-12-31,At Risk
+G-0855,EMP-490,2026,Reliability,Deployments without rollback,%,95,58.0,61,Achieve 95% on 'Deployments without rollback' by 31 Dec 2026,2026-12-31,At Risk
+G-0856,EMP-490,2026,Automation,Manual tasks automated,count,5,2.8,55,Achieve 5 count on 'Manual tasks automated' by 31 Dec 2026,2026-12-31,At Risk
+G-0857,EMP-491,2026,Requirements,Requirement documents signed off,count,8,4.5,56,Achieve 8 count on 'Requirement documents signed off' by 31 Dec 2026,2026-12-31,At Risk
+G-0858,EMP-491,2026,Stakeholder mgmt,Stakeholder satisfaction,%,85,53.5,63,Achieve 85% on 'Stakeholder satisfaction' by 31 Dec 2026,2026-12-31,At Risk
+G-0859,EMP-492,2026,Quality assurance,Test cases executed,count,150,66.0,44,Achieve 150 count on 'Test cases executed' by 31 Dec 2026,2026-12-31,At Risk
+G-0860,EMP-492,2026,Defect prevention,Escaped-defect reduction,%,15,6.9,46,Achieve 15% on 'Escaped-defect reduction' by 31 Dec 2026,2026-12-31,At Risk
+G-0861,EMP-493,2026,Pipeline,Qualified leads generated,count,40,22.4,56,Achieve 40 count on 'Qualified leads generated' by 31 Dec 2026,2026-12-31,At Risk
+G-0862,EMP-493,2026,Campaigns,Campaigns delivered on time,%,90,52.2,58,Achieve 90% on 'Campaigns delivered on time' by 31 Dec 2026,2026-12-31,At Risk
+G-0863,EMP-494,2026,Accuracy,Reconciliations completed on time,%,98,45.1,46,Achieve 98% on 'Reconciliations completed on time' by 31 Dec 2026,2026-12-31,At Risk
+G-0864,EMP-494,2026,Reporting,Monthly reports on time,count,12,8.3,69,Achieve 12 count on 'Monthly reports on time' by 31 Dec 2026,2026-12-31,At Risk
+G-0865,EMP-495,2026,Requirements,Requirement documents signed off,count,8,4.3,54,Achieve 8 count on 'Requirement documents signed off' by 31 Dec 2026,2026-12-31,At Risk
+G-0866,EMP-495,2026,Stakeholder mgmt,Stakeholder satisfaction,%,85,45.9,54,Achieve 85% on 'Stakeholder satisfaction' by 31 Dec 2026,2026-12-31,At Risk
+G-0867,EMP-496,2026,Delivery,Sprint stories delivered,%,90,56.7,63,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,At Risk
+G-0868,EMP-496,2026,Quality,Peer-reviewed PRs merged,count,20,11.6,58,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0869,EMP-497,2026,Delivery,Sprint stories delivered,%,90,63.0,70,Achieve 90% on 'Sprint stories delivered' by 31 Dec 2026,2026-12-31,On Track
+G-0870,EMP-497,2026,Quality,Peer-reviewed PRs merged,count,20,9.6,48,Achieve 20 count on 'Peer-reviewed PRs merged' by 31 Dec 2026,2026-12-31,At Risk
+G-0871,EMP-498,2026,Responsiveness,Tickets resolved within SLA,%,92,39.6,43,Achieve 92% on 'Tickets resolved within SLA' by 31 Dec 2026,2026-12-31,At Risk
+G-0872,EMP-498,2026,Satisfaction,CSAT score,%,88,49.3,56,Achieve 88% on 'CSAT score' by 31 Dec 2026,2026-12-31,At Risk
+G-0873,EMP-499,2026,Design delivery,Design tasks approved first time,%,80,48.0,60,Achieve 80% on 'Design tasks approved first time' by 31 Dec 2026,2026-12-31,At Risk
+G-0874,EMP-499,2026,User research,Research sessions run,count,6,2.7,45,Achieve 6 count on 'Research sessions run' by 31 Dec 2026,2026-12-31,At Risk
+G-0875,EMP-500,2026,Requirements,Requirement documents signed off,count,8,3.4,43,Achieve 8 count on 'Requirement documents signed off' by 31 Dec 2026,2026-12-31,At Risk
+G-0876,EMP-500,2026,Stakeholder mgmt,Stakeholder satisfaction,%,85,52.7,62,Achieve 85% on 'Stakeholder satisfaction' by 31 Dec 2026,2026-12-31,At Risk

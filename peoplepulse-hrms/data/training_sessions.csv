@@ -1,0 +1,25 @@
+session_id,title,category,date,hours,target_department,mandatory,trainer
+TR-01,Code of Conduct & Policy Refresher,Compliance,2026-01-20,2,All,True,Internal
+TR-02,Information Security Awareness,Compliance,2026-02-03,2,All,True,External
+TR-03,Git & Code Review Practices,Technical,2026-02-18,4,Engineering,False,External
+TR-04,Cloud Fundamentals,Technical,2026-03-04,6,DevOps,False,Internal
+TR-05,Test Automation Basics,Technical,2026-03-19,6,QA,False,Internal
+TR-06,UX Research Methods,Technical,2026-04-02,4,Product & Design,False,External
+TR-07,Business Writing,Soft Skills,2026-04-17,3,All,False,Internal
+TR-08,Giving & Receiving Feedback,Soft Skills,2026-05-01,3,All,False,External
+TR-09,New Manager Essentials,Leadership,2026-05-16,6,All,False,External
+TR-10,Customer Communication Skills,Soft Skills,2026-05-30,4,Customer Support,False,Internal
+TR-11,Consultative Selling,Technical,2026-06-14,4,Sales & Marketing,False,External
+TR-12,Excel for Finance Reporting,Technical,2026-06-28,4,Finance,False,External
+TR-13,Time & Priority Management,Soft Skills,2026-07-13,3,All,False,Internal
+TR-14,Secure Coding,Technical,2026-07-27,6,Engineering,False,External
+TR-15,Requirement Analysis Workshop,Technical,2026-08-11,6,Business Analysis,False,Internal
+TR-16,Wellbeing & Stress Management,Soft Skills,2026-08-25,2,All,False,External
+TR-17,Mentoring Skills,Leadership,2026-09-09,4,All,False,Internal
+TR-18,Agile & Scrum Practices,Technical,2026-09-23,4,Engineering,False,External
+TR-19,Incident Response Drill,Technical,2026-10-08,3,DevOps,False,External
+TR-20,Data-driven Decision Making,Technical,2026-10-22,4,All,False,Internal
+TR-21,Policy Refresher: Leave & Attendance,Compliance,2026-11-06,1,All,True,Internal
+TR-22,Presentation Skills,Soft Skills,2026-11-20,3,All,False,Internal
+TR-23,Career Development Planning,Leadership,2026-12-05,3,All,False,Internal
+TR-24,Year-end Review Preparation,Compliance,2026-12-20,2,All,True,Internal

@@ -1,0 +1,235 @@
+employee_id,task_no,task,responsible,joining_date,due_date,status
+EMP-475,1,Offer letter issued,HR,2026-09-03,2026-08-27,Complete
+EMP-475,2,Required documents collected,HR,2026-09-03,2026-09-03,Complete
+EMP-475,3,Employee information entered,HR,2026-09-03,2026-09-04,Complete
+EMP-475,4,Email account created,IT,2026-09-03,2026-09-03,Complete
+EMP-475,5,Laptop assigned,IT,2026-09-03,2026-09-04,Complete
+EMP-475,6,Team introduction,Manager,2026-09-03,2026-09-05,Complete
+EMP-475,7,Company orientation,HR,2026-09-03,2026-09-06,Complete
+EMP-475,8,Policy acknowledgement,Employee,2026-09-03,2026-09-08,Complete
+EMP-475,9,Probation review scheduled,HR/Manager,2026-09-03,2026-09-17,Complete
+EMP-476,1,Offer letter issued,HR,2026-09-06,2026-08-30,Complete
+EMP-476,2,Required documents collected,HR,2026-09-06,2026-09-06,Complete
+EMP-476,3,Employee information entered,HR,2026-09-06,2026-09-07,Complete
+EMP-476,4,Email account created,IT,2026-09-06,2026-09-06,Complete
+EMP-476,5,Laptop assigned,IT,2026-09-06,2026-09-07,Complete
+EMP-476,6,Team introduction,Manager,2026-09-06,2026-09-08,Complete
+EMP-476,7,Company orientation,HR,2026-09-06,2026-09-09,Complete
+EMP-476,8,Policy acknowledgement,Employee,2026-09-06,2026-09-11,Complete
+EMP-476,9,Probation review scheduled,HR/Manager,2026-09-06,2026-09-20,Complete
+EMP-477,1,Offer letter issued,HR,2026-09-10,2026-09-03,Complete
+EMP-477,2,Required documents collected,HR,2026-09-10,2026-09-10,Complete
+EMP-477,3,Employee information entered,HR,2026-09-10,2026-09-11,Complete
+EMP-477,4,Email account created,IT,2026-09-10,2026-09-10,Complete
+EMP-477,5,Laptop assigned,IT,2026-09-10,2026-09-11,Complete
+EMP-477,6,Team introduction,Manager,2026-09-10,2026-09-12,Complete
+EMP-477,7,Company orientation,HR,2026-09-10,2026-09-13,Complete
+EMP-477,8,Policy acknowledgement,Employee,2026-09-10,2026-09-15,Complete
+EMP-477,9,Probation review scheduled,HR/Manager,2026-09-10,2026-09-24,Complete
+EMP-478,1,Offer letter issued,HR,2026-09-13,2026-09-06,Complete
+EMP-478,2,Required documents collected,HR,2026-09-13,2026-09-13,Complete
+EMP-478,3,Employee information entered,HR,2026-09-13,2026-09-14,Complete
+EMP-478,4,Email account created,IT,2026-09-13,2026-09-13,Complete
+EMP-478,5,Laptop assigned,IT,2026-09-13,2026-09-14,Complete
+EMP-478,6,Team introduction,Manager,2026-09-13,2026-09-15,Complete
+EMP-478,7,Company orientation,HR,2026-09-13,2026-09-16,Complete
+EMP-478,8,Policy acknowledgement,Employee,2026-09-13,2026-09-18,Complete
+EMP-478,9,Probation review scheduled,HR/Manager,2026-09-13,2026-09-27,Complete
+EMP-479,1,Offer letter issued,HR,2026-09-15,2026-09-08,Overdue
+EMP-479,2,Required documents collected,HR,2026-09-15,2026-09-15,Complete
+EMP-479,3,Employee information entered,HR,2026-09-15,2026-09-16,Complete
+EMP-479,4,Email account created,IT,2026-09-15,2026-09-15,Complete
+EMP-479,5,Laptop assigned,IT,2026-09-15,2026-09-16,Complete
+EMP-479,6,Team introduction,Manager,2026-09-15,2026-09-17,Complete
+EMP-479,7,Company orientation,HR,2026-09-15,2026-09-18,Complete
+EMP-479,8,Policy acknowledgement,Employee,2026-09-15,2026-09-20,Complete
+EMP-479,9,Probation review scheduled,HR/Manager,2026-09-15,2026-09-29,Complete
+EMP-480,1,Offer letter issued,HR,2026-09-15,2026-09-08,Complete
+EMP-480,2,Required documents collected,HR,2026-09-15,2026-09-15,Complete
+EMP-480,3,Employee information entered,HR,2026-09-15,2026-09-16,Complete
+EMP-480,4,Email account created,IT,2026-09-15,2026-09-15,Complete
+EMP-480,5,Laptop assigned,IT,2026-09-15,2026-09-16,Complete
+EMP-480,6,Team introduction,Manager,2026-09-15,2026-09-17,Complete
+EMP-480,7,Company orientation,HR,2026-09-15,2026-09-18,Complete
+EMP-480,8,Policy acknowledgement,Employee,2026-09-15,2026-09-20,Complete
+EMP-480,9,Probation review scheduled,HR/Manager,2026-09-15,2026-09-29,Complete
+EMP-481,1,Offer letter issued,HR,2026-09-30,2026-09-23,Complete
+EMP-481,2,Required documents collected,HR,2026-09-30,2026-09-30,Complete
+EMP-481,3,Employee information entered,HR,2026-09-30,2026-10-01,Complete
+EMP-481,4,Email account created,IT,2026-09-30,2026-09-30,Complete
+EMP-481,5,Laptop assigned,IT,2026-09-30,2026-10-01,Complete
+EMP-481,6,Team introduction,Manager,2026-09-30,2026-10-02,Complete
+EMP-481,7,Company orientation,HR,2026-09-30,2026-10-03,Complete
+EMP-481,8,Policy acknowledgement,Employee,2026-09-30,2026-10-05,Complete
+EMP-481,9,Probation review scheduled,HR/Manager,2026-09-30,2026-10-14,Complete
+EMP-482,1,Offer letter issued,HR,2026-09-30,2026-09-23,Complete
+EMP-482,2,Required documents collected,HR,2026-09-30,2026-09-30,Complete
+EMP-482,3,Employee information entered,HR,2026-09-30,2026-10-01,Complete
+EMP-482,4,Email account created,IT,2026-09-30,2026-09-30,Complete
+EMP-482,5,Laptop assigned,IT,2026-09-30,2026-10-01,Complete
+EMP-482,6,Team introduction,Manager,2026-09-30,2026-10-02,Complete
+EMP-482,7,Company orientation,HR,2026-09-30,2026-10-03,Complete
+EMP-482,8,Policy acknowledgement,Employee,2026-09-30,2026-10-05,Complete
+EMP-482,9,Probation review scheduled,HR/Manager,2026-09-30,2026-10-14,Complete
+EMP-483,1,Offer letter issued,HR,2026-10-03,2026-09-26,Complete
+EMP-483,2,Required documents collected,HR,2026-10-03,2026-10-03,Complete
+EMP-483,3,Employee information entered,HR,2026-10-03,2026-10-04,Complete
+EMP-483,4,Email account created,IT,2026-10-03,2026-10-03,Complete
+EMP-483,5,Laptop assigned,IT,2026-10-03,2026-10-04,Complete
+EMP-483,6,Team introduction,Manager,2026-10-03,2026-10-05,Complete
+EMP-483,7,Company orientation,HR,2026-10-03,2026-10-06,Complete
+EMP-483,8,Policy acknowledgement,Employee,2026-10-03,2026-10-08,Complete
+EMP-483,9,Probation review scheduled,HR/Manager,2026-10-03,2026-10-17,Complete
+EMP-484,1,Offer letter issued,HR,2026-10-04,2026-09-27,Complete
+EMP-484,2,Required documents collected,HR,2026-10-04,2026-10-04,Complete
+EMP-484,3,Employee information entered,HR,2026-10-04,2026-10-05,Complete
+EMP-484,4,Email account created,IT,2026-10-04,2026-10-04,Complete
+EMP-484,5,Laptop assigned,IT,2026-10-04,2026-10-05,Complete
+EMP-484,6,Team introduction,Manager,2026-10-04,2026-10-06,Complete
+EMP-484,7,Company orientation,HR,2026-10-04,2026-10-07,Complete
+EMP-484,8,Policy acknowledgement,Employee,2026-10-04,2026-10-09,Complete
+EMP-484,9,Probation review scheduled,HR/Manager,2026-10-04,2026-10-18,Complete
+EMP-485,1,Offer letter issued,HR,2026-10-05,2026-09-28,Complete
+EMP-485,2,Required documents collected,HR,2026-10-05,2026-10-05,Overdue
+EMP-485,3,Employee information entered,HR,2026-10-05,2026-10-06,Complete
+EMP-485,4,Email account created,IT,2026-10-05,2026-10-05,Complete
+EMP-485,5,Laptop assigned,IT,2026-10-05,2026-10-06,Complete
+EMP-485,6,Team introduction,Manager,2026-10-05,2026-10-07,Complete
+EMP-485,7,Company orientation,HR,2026-10-05,2026-10-08,Complete
+EMP-485,8,Policy acknowledgement,Employee,2026-10-05,2026-10-10,Complete
+EMP-485,9,Probation review scheduled,HR/Manager,2026-10-05,2026-10-19,Complete
+EMP-486,1,Offer letter issued,HR,2026-10-09,2026-10-02,Complete
+EMP-486,2,Required documents collected,HR,2026-10-09,2026-10-09,Overdue
+EMP-486,3,Employee information entered,HR,2026-10-09,2026-10-10,Complete
+EMP-486,4,Email account created,IT,2026-10-09,2026-10-09,Complete
+EMP-486,5,Laptop assigned,IT,2026-10-09,2026-10-10,Complete
+EMP-486,6,Team introduction,Manager,2026-10-09,2026-10-11,Complete
+EMP-486,7,Company orientation,HR,2026-10-09,2026-10-12,Complete
+EMP-486,8,Policy acknowledgement,Employee,2026-10-09,2026-10-14,Complete
+EMP-486,9,Probation review scheduled,HR/Manager,2026-10-09,2026-10-23,Complete
+EMP-487,1,Offer letter issued,HR,2026-10-09,2026-10-02,Complete
+EMP-487,2,Required documents collected,HR,2026-10-09,2026-10-09,Complete
+EMP-487,3,Employee information entered,HR,2026-10-09,2026-10-10,Complete
+EMP-487,4,Email account created,IT,2026-10-09,2026-10-09,Complete
+EMP-487,5,Laptop assigned,IT,2026-10-09,2026-10-10,Complete
+EMP-487,6,Team introduction,Manager,2026-10-09,2026-10-11,Complete
+EMP-487,7,Company orientation,HR,2026-10-09,2026-10-12,Complete
+EMP-487,8,Policy acknowledgement,Employee,2026-10-09,2026-10-14,Complete
+EMP-487,9,Probation review scheduled,HR/Manager,2026-10-09,2026-10-23,Complete
+EMP-488,1,Offer letter issued,HR,2026-10-16,2026-10-09,Complete
+EMP-488,2,Required documents collected,HR,2026-10-16,2026-10-16,Complete
+EMP-488,3,Employee information entered,HR,2026-10-16,2026-10-17,Complete
+EMP-488,4,Email account created,IT,2026-10-16,2026-10-16,Complete
+EMP-488,5,Laptop assigned,IT,2026-10-16,2026-10-17,Complete
+EMP-488,6,Team introduction,Manager,2026-10-16,2026-10-18,Complete
+EMP-488,7,Company orientation,HR,2026-10-16,2026-10-19,Complete
+EMP-488,8,Policy acknowledgement,Employee,2026-10-16,2026-10-21,Complete
+EMP-488,9,Probation review scheduled,HR/Manager,2026-10-16,2026-10-30,Complete
+EMP-489,1,Offer letter issued,HR,2026-10-16,2026-10-09,Overdue
+EMP-489,2,Required documents collected,HR,2026-10-16,2026-10-16,Complete
+EMP-489,3,Employee information entered,HR,2026-10-16,2026-10-17,Complete
+EMP-489,4,Email account created,IT,2026-10-16,2026-10-16,Complete
+EMP-489,5,Laptop assigned,IT,2026-10-16,2026-10-17,Complete
+EMP-489,6,Team introduction,Manager,2026-10-16,2026-10-18,Complete
+EMP-489,7,Company orientation,HR,2026-10-16,2026-10-19,Complete
+EMP-489,8,Policy acknowledgement,Employee,2026-10-16,2026-10-21,Complete
+EMP-489,9,Probation review scheduled,HR/Manager,2026-10-16,2026-10-30,Complete
+EMP-490,1,Offer letter issued,HR,2026-10-19,2026-10-12,Complete
+EMP-490,2,Required documents collected,HR,2026-10-19,2026-10-19,Complete
+EMP-490,3,Employee information entered,HR,2026-10-19,2026-10-20,Complete
+EMP-490,4,Email account created,IT,2026-10-19,2026-10-19,Complete
+EMP-490,5,Laptop assigned,IT,2026-10-19,2026-10-20,Complete
+EMP-490,6,Team introduction,Manager,2026-10-19,2026-10-21,Complete
+EMP-490,7,Company orientation,HR,2026-10-19,2026-10-22,Complete
+EMP-490,8,Policy acknowledgement,Employee,2026-10-19,2026-10-24,Complete
+EMP-490,9,Probation review scheduled,HR/Manager,2026-10-19,2026-11-02,Complete
+EMP-491,1,Offer letter issued,HR,2026-10-20,2026-10-13,Complete
+EMP-491,2,Required documents collected,HR,2026-10-20,2026-10-20,Complete
+EMP-491,3,Employee information entered,HR,2026-10-20,2026-10-21,Complete
+EMP-491,4,Email account created,IT,2026-10-20,2026-10-20,Complete
+EMP-491,5,Laptop assigned,IT,2026-10-20,2026-10-21,Complete
+EMP-491,6,Team introduction,Manager,2026-10-20,2026-10-22,Complete
+EMP-491,7,Company orientation,HR,2026-10-20,2026-10-23,Complete
+EMP-491,8,Policy acknowledgement,Employee,2026-10-20,2026-10-25,Complete
+EMP-491,9,Probation review scheduled,HR/Manager,2026-10-20,2026-11-03,Complete
+EMP-492,1,Offer letter issued,HR,2026-10-20,2026-10-13,Overdue
+EMP-492,2,Required documents collected,HR,2026-10-20,2026-10-20,Complete
+EMP-492,3,Employee information entered,HR,2026-10-20,2026-10-21,Complete
+EMP-492,4,Email account created,IT,2026-10-20,2026-10-20,Complete
+EMP-492,5,Laptop assigned,IT,2026-10-20,2026-10-21,Complete
+EMP-492,6,Team introduction,Manager,2026-10-20,2026-10-22,Complete
+EMP-492,7,Company orientation,HR,2026-10-20,2026-10-23,Complete
+EMP-492,8,Policy acknowledgement,Employee,2026-10-20,2026-10-25,Complete
+EMP-492,9,Probation review scheduled,HR/Manager,2026-10-20,2026-11-03,Complete
+EMP-493,1,Offer letter issued,HR,2026-10-21,2026-10-14,Complete
+EMP-493,2,Required documents collected,HR,2026-10-21,2026-10-21,Complete
+EMP-493,3,Employee information entered,HR,2026-10-21,2026-10-22,Complete
+EMP-493,4,Email account created,IT,2026-10-21,2026-10-21,Complete
+EMP-493,5,Laptop assigned,IT,2026-10-21,2026-10-22,Complete
+EMP-493,6,Team introduction,Manager,2026-10-21,2026-10-23,Complete
+EMP-493,7,Company orientation,HR,2026-10-21,2026-10-24,Complete
+EMP-493,8,Policy acknowledgement,Employee,2026-10-21,2026-10-26,Complete
+EMP-493,9,Probation review scheduled,HR/Manager,2026-10-21,2026-11-04,Complete
+EMP-494,1,Offer letter issued,HR,2026-10-25,2026-10-18,Complete
+EMP-494,2,Required documents collected,HR,2026-10-25,2026-10-25,Complete
+EMP-494,3,Employee information entered,HR,2026-10-25,2026-10-26,Complete
+EMP-494,4,Email account created,IT,2026-10-25,2026-10-25,Complete
+EMP-494,5,Laptop assigned,IT,2026-10-25,2026-10-26,Complete
+EMP-494,6,Team introduction,Manager,2026-10-25,2026-10-27,Complete
+EMP-494,7,Company orientation,HR,2026-10-25,2026-10-28,Complete
+EMP-494,8,Policy acknowledgement,Employee,2026-10-25,2026-10-30,Complete
+EMP-494,9,Probation review scheduled,HR/Manager,2026-10-25,2026-11-08,Complete
+EMP-495,1,Offer letter issued,HR,2026-10-29,2026-10-22,Complete
+EMP-495,2,Required documents collected,HR,2026-10-29,2026-10-29,Overdue
+EMP-495,3,Employee information entered,HR,2026-10-29,2026-10-30,Complete
+EMP-495,4,Email account created,IT,2026-10-29,2026-10-29,Complete
+EMP-495,5,Laptop assigned,IT,2026-10-29,2026-10-30,Complete
+EMP-495,6,Team introduction,Manager,2026-10-29,2026-10-31,Complete
+EMP-495,7,Company orientation,HR,2026-10-29,2026-11-01,Complete
+EMP-495,8,Policy acknowledgement,Employee,2026-10-29,2026-11-03,Complete
+EMP-495,9,Probation review scheduled,HR/Manager,2026-10-29,2026-11-12,Complete
+EMP-496,1,Offer letter issued,HR,2026-11-05,2026-10-29,Complete
+EMP-496,2,Required documents collected,HR,2026-11-05,2026-11-05,Complete
+EMP-496,3,Employee information entered,HR,2026-11-05,2026-11-06,Complete
+EMP-496,4,Email account created,IT,2026-11-05,2026-11-05,Complete
+EMP-496,5,Laptop assigned,IT,2026-11-05,2026-11-06,Complete
+EMP-496,6,Team introduction,Manager,2026-11-05,2026-11-07,Complete
+EMP-496,7,Company orientation,HR,2026-11-05,2026-11-08,Complete
+EMP-496,8,Policy acknowledgement,Employee,2026-11-05,2026-11-10,Complete
+EMP-496,9,Probation review scheduled,HR/Manager,2026-11-05,2026-11-19,Complete
+EMP-497,1,Offer letter issued,HR,2026-11-07,2026-10-31,Complete
+EMP-497,2,Required documents collected,HR,2026-11-07,2026-11-07,Complete
+EMP-497,3,Employee information entered,HR,2026-11-07,2026-11-08,Complete
+EMP-497,4,Email account created,IT,2026-11-07,2026-11-07,Complete
+EMP-497,5,Laptop assigned,IT,2026-11-07,2026-11-08,Complete
+EMP-497,6,Team introduction,Manager,2026-11-07,2026-11-09,Complete
+EMP-497,7,Company orientation,HR,2026-11-07,2026-11-10,Complete
+EMP-497,8,Policy acknowledgement,Employee,2026-11-07,2026-11-12,Complete
+EMP-497,9,Probation review scheduled,HR/Manager,2026-11-07,2026-11-21,Complete
+EMP-498,1,Offer letter issued,HR,2026-11-09,2026-11-02,Overdue
+EMP-498,2,Required documents collected,HR,2026-11-09,2026-11-09,Complete
+EMP-498,3,Employee information entered,HR,2026-11-09,2026-11-10,Complete
+EMP-498,4,Email account created,IT,2026-11-09,2026-11-09,Complete
+EMP-498,5,Laptop assigned,IT,2026-11-09,2026-11-10,Complete
+EMP-498,6,Team introduction,Manager,2026-11-09,2026-11-11,Complete
+EMP-498,7,Company orientation,HR,2026-11-09,2026-11-12,Complete
+EMP-498,8,Policy acknowledgement,Employee,2026-11-09,2026-11-14,Complete
+EMP-498,9,Probation review scheduled,HR/Manager,2026-11-09,2026-11-23,Complete
+EMP-499,1,Offer letter issued,HR,2026-11-15,2026-11-08,Complete
+EMP-499,2,Required documents collected,HR,2026-11-15,2026-11-15,Complete
+EMP-499,3,Employee information entered,HR,2026-11-15,2026-11-16,Complete
+EMP-499,4,Email account created,IT,2026-11-15,2026-11-15,Complete
+EMP-499,5,Laptop assigned,IT,2026-11-15,2026-11-16,Complete
+EMP-499,6,Team introduction,Manager,2026-11-15,2026-11-17,Complete
+EMP-499,7,Company orientation,HR,2026-11-15,2026-11-18,Complete
+EMP-499,8,Policy acknowledgement,Employee,2026-11-15,2026-11-20,Complete
+EMP-499,9,Probation review scheduled,HR/Manager,2026-11-15,2026-11-29,Complete
+EMP-500,1,Offer letter issued,HR,2026-11-20,2026-11-13,Complete
+EMP-500,2,Required documents collected,HR,2026-11-20,2026-11-20,Complete
+EMP-500,3,Employee information entered,HR,2026-11-20,2026-11-21,Complete
+EMP-500,4,Email account created,IT,2026-11-20,2026-11-20,Complete
+EMP-500,5,Laptop assigned,IT,2026-11-20,2026-11-21,Complete
+EMP-500,6,Team introduction,Manager,2026-11-20,2026-11-22,Complete
+EMP-500,7,Company orientation,HR,2026-11-20,2026-11-23,Complete
+EMP-500,8,Policy acknowledgement,Employee,2026-11-20,2026-11-25,Complete
+EMP-500,9,Probation review scheduled,HR/Manager,2026-11-20,2026-12-04,Pending

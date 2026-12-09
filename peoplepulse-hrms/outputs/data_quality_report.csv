@@ -1,0 +1,26 @@
+csv_row,employee_id,rule,severity,detail
+7,EMP-006,Missing required field,High,'department' is empty
+12,EMP-011,Missing required field,High,'email' is empty
+18,EMP-017,Duplicate employee ID (identical row),High,Exact duplicate record
+35,EMP-034,Missing required field,High,'phone' is empty
+51,EMP-050,Duplicate employee ID (different data),High,Same ID used by different records
+57,EMP-056,Status 'Active' but exit date present,High,Status/exit-date conflict
+63,EMP-062,Missing required field,High,'reporting_manager' is empty
+79,EMP-078,Missing required field,High,'email' is empty
+92,EMP-091,Probation end before joining date,High,Date logic error
+101,EMP-7A,Invalid employee ID format,High,Expected EMP-### 
+152,EMP-151,Missing required field,High,'email' is empty
+212,EMP-211,Missing required field,High,'phone' is empty
+242,EMP-241,Missing required field,High,'reporting_manager' is empty
+303,EMP-302,Status 'Active' but exit date present,High,Status/exit-date conflict
+335,EMP-334,Probation end before joining date,High,Date logic error
+402,EMP-401,Missing required field,High,'joining_date' is empty
+502,EMP-017,Duplicate employee ID (identical row),High,Exact duplicate record
+503,EMP-050,Duplicate employee ID (different data),High,Same ID used by different records
+14,EMP-013,Department not in approved list / inconsistent spelling,Medium,'enginering'
+46,EMP-045,Department not in approved list / inconsistent spelling,Medium,'QA '
+121,EMP-120,Possible duplicate person,Medium,Same email under different employee IDs
+132,EMP-131,Department not in approved list / inconsistent spelling,Medium,'customer support'
+223,EMP-222,Invalid email format,Medium,employee222@example
+301,EMP-300,Possible duplicate person,Medium,Same email under different employee IDs
+504,EMP-501,Possible duplicate person,Medium,Same email under different employee IDs

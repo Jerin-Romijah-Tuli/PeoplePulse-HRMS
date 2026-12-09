@@ -1,0 +1,37 @@
+requisition_id,position,department,openings,hiring_manager,requisition_date,advertised_date,status,hires_accepted,filled_date
+REQ-2026-001,HR Executive,HR,1,Manager H-2,2026-06-28,2026-07-05,Filled,1,2026-09-06
+REQ-2026-002,Business Analyst,Business Analysis,2,Manager BA-1,2026-03-15,2026-03-20,Filled,2,2026-06-03
+REQ-2026-003,Senior Software Engineer,Engineering,1,Manager E-2,2026-09-05,2026-09-08,Open,0,
+REQ-2026-004,QA Engineer,QA,2,Manager Q-1,2026-03-22,2026-03-24,Filled,2,2026-05-27
+REQ-2026-005,Associate Software Engineer,Engineering,1,Manager E-3,2026-06-30,2026-07-05,Filled,1,2026-08-18
+REQ-2026-006,Business Analyst,Business Analysis,1,Manager BA-3,2026-04-26,2026-04-29,Cancelled,0,
+REQ-2026-007,Software Engineer,Engineering,2,Manager E-1,2026-08-12,2026-08-18,Filled,2,2026-10-19
+REQ-2026-008,Office Coordinator,Admin & Operations,1,Manager AO-2,2026-07-10,2026-07-14,Open,0,
+REQ-2026-009,Office Coordinator,Admin & Operations,1,Manager AO-1,2026-03-17,2026-03-24,Cancelled,0,
+REQ-2026-010,Systems Engineer,DevOps,2,Manager D-3,2026-06-09,2026-06-16,Open,0,
+REQ-2026-011,Senior Software Engineer,Engineering,2,Manager E-3,2026-08-04,2026-08-11,Open,0,
+REQ-2026-012,Tech Lead,Engineering,2,Manager E-2,2026-03-13,2026-03-19,Cancelled,0,
+REQ-2026-013,Tech Lead,Engineering,1,Manager E-3,2026-08-03,2026-08-09,Filled,1,2026-09-20
+REQ-2026-014,Software Engineer,Engineering,3,Manager E-3,2026-01-30,2026-02-02,Filled,3,2026-03-25
+REQ-2026-015,Senior QA Engineer,QA,1,Manager Q-3,2026-06-05,2026-06-09,Filled,1,2026-07-29
+REQ-2026-016,Tech Lead,Engineering,1,Manager E-1,2026-06-07,2026-06-10,Filled,1,2026-07-14
+REQ-2026-017,Support Engineer,Customer Support,2,Manager CS-1,2026-02-14,2026-02-17,Filled,2,2026-04-18
+REQ-2026-018,Senior Software Engineer,Engineering,1,Manager E-3,2026-09-04,2026-09-07,Filled,1,2026-10-04
+REQ-2026-019,Marketing Executive,Sales & Marketing,1,Manager SM-1,2026-05-23,2026-05-29,Filled,1,2026-08-11
+REQ-2026-020,Associate Software Engineer,Engineering,3,Manager E-2,2026-10-15,2026-10-22,Open,1,
+REQ-2026-021,Associate Software Engineer,Engineering,1,Manager E-2,2026-08-12,2026-08-14,Filled,1,2026-10-31
+REQ-2026-022,Associate Software Engineer,Engineering,1,Manager E-2,2026-10-04,2026-10-06,Filled,1,2026-11-13
+REQ-2026-023,Associate Software Engineer,Engineering,2,Manager E-3,2026-10-07,2026-10-14,Open,0,
+REQ-2026-024,Systems Engineer,DevOps,1,Manager D-3,2026-02-15,2026-02-22,Cancelled,0,
+REQ-2026-025,Software Engineer,Engineering,1,Manager E-3,2026-08-07,2026-08-09,Filled,1,2026-09-09
+REQ-2026-026,Support Engineer,Customer Support,3,Manager CS-2,2026-10-04,2026-10-11,Open,1,
+REQ-2026-027,Talent Acquisition Executive,HR,3,Manager H-1,2026-05-03,2026-05-08,Filled,3,2026-07-13
+REQ-2026-028,UI/UX Designer,Product & Design,1,Manager PD-2,2026-09-16,2026-09-18,Filled,1,2026-10-26
+REQ-2026-029,Marketing Executive,Sales & Marketing,1,Manager SM-1,2026-05-05,2026-05-11,Filled,1,2026-06-12
+REQ-2026-030,Sales Executive,Sales & Marketing,1,Manager SM-1,2026-08-09,2026-08-13,Filled,1,2026-10-07
+REQ-2026-031,Software Engineer,Engineering,1,Manager E-2,2026-04-30,2026-05-06,Filled,1,2026-07-16
+REQ-2026-032,Tech Lead,Engineering,2,Manager E-2,2026-10-14,2026-10-20,Open,1,
+REQ-2026-033,Tech Lead,Engineering,1,Manager E-3,2026-03-17,2026-03-21,Open,0,
+REQ-2026-034,Senior Software Engineer,Engineering,2,Manager E-1,2026-03-19,2026-03-23,Filled,2,2026-05-06
+REQ-2026-035,Senior Business Analyst,Business Analysis,1,Manager BA-2,2026-04-13,2026-04-18,Filled,1,2026-06-18
+REQ-2026-036,Tech Lead,Engineering,1,Manager E-2,2026-03-20,2026-03-22,Open,0,

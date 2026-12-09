@@ -1,0 +1,64 @@
+employee_id,task_no,task,responsible,exit_date,due_date,status
+EMP-408,1,Resignation received,HR,2026-11-02,2026-10-03,Complete
+EMP-408,2,Resignation acknowledgement,HR,2026-11-02,2026-10-04,Complete
+EMP-408,3,Notice period tracking,HR,2026-11-02,2026-11-01,Complete
+EMP-408,4,Exit interview,HR,2026-11-02,2026-10-30,Complete
+EMP-408,5,Knowledge transfer,Manager,2026-11-02,2026-10-31,Complete
+EMP-408,6,Company assets returned,IT/Admin,2026-11-02,2026-11-02,Complete
+EMP-408,7,Access revocation coordination,IT,2026-11-02,2026-11-02,Complete
+EMP-408,8,Final clearance (dues & settlement),Finance/HR,2026-11-02,2026-11-05,Complete
+EMP-408,9,Employee record updated,HR,2026-11-02,2026-11-06,Complete
+EMP-410,1,Resignation received,HR,2026-09-09,2026-08-10,Complete
+EMP-410,2,Resignation acknowledgement,HR,2026-09-09,2026-08-11,Complete
+EMP-410,3,Notice period tracking,HR,2026-09-09,2026-09-08,Complete
+EMP-410,4,Exit interview,HR,2026-09-09,2026-09-06,Complete
+EMP-410,5,Knowledge transfer,Manager,2026-09-09,2026-09-07,Complete
+EMP-410,6,Company assets returned,IT/Admin,2026-09-09,2026-09-09,Complete
+EMP-410,7,Access revocation coordination,IT,2026-09-09,2026-09-09,Complete
+EMP-410,8,Final clearance (dues & settlement),Finance/HR,2026-09-09,2026-09-12,Complete
+EMP-410,9,Employee record updated,HR,2026-09-09,2026-09-13,Complete
+EMP-442,1,Resignation received,HR,2026-10-01,2026-09-01,Complete
+EMP-442,2,Resignation acknowledgement,HR,2026-10-01,2026-09-02,Complete
+EMP-442,3,Notice period tracking,HR,2026-10-01,2026-09-30,Overdue
+EMP-442,4,Exit interview,HR,2026-10-01,2026-09-28,Complete
+EMP-442,5,Knowledge transfer,Manager,2026-10-01,2026-09-29,Complete
+EMP-442,6,Company assets returned,IT/Admin,2026-10-01,2026-10-01,Overdue
+EMP-442,7,Access revocation coordination,IT,2026-10-01,2026-10-01,Complete
+EMP-442,8,Final clearance (dues & settlement),Finance/HR,2026-10-01,2026-10-04,Complete
+EMP-442,9,Employee record updated,HR,2026-10-01,2026-10-05,Complete
+EMP-451,1,Resignation received,HR,2026-09-17,2026-08-18,Complete
+EMP-451,2,Resignation acknowledgement,HR,2026-09-17,2026-08-19,Complete
+EMP-451,3,Notice period tracking,HR,2026-09-17,2026-09-16,Complete
+EMP-451,4,Exit interview,HR,2026-09-17,2026-09-14,Complete
+EMP-451,5,Knowledge transfer,Manager,2026-09-17,2026-09-15,Complete
+EMP-451,6,Company assets returned,IT/Admin,2026-09-17,2026-09-17,Complete
+EMP-451,7,Access revocation coordination,IT,2026-09-17,2026-09-17,Complete
+EMP-451,8,Final clearance (dues & settlement),Finance/HR,2026-09-17,2026-09-20,Complete
+EMP-451,9,Employee record updated,HR,2026-09-17,2026-09-21,Complete
+EMP-465,1,Resignation received,HR,2026-10-23,2026-09-23,Complete
+EMP-465,2,Resignation acknowledgement,HR,2026-10-23,2026-09-24,Complete
+EMP-465,3,Notice period tracking,HR,2026-10-23,2026-10-22,Overdue
+EMP-465,4,Exit interview,HR,2026-10-23,2026-10-20,Overdue
+EMP-465,5,Knowledge transfer,Manager,2026-10-23,2026-10-21,Complete
+EMP-465,6,Company assets returned,IT/Admin,2026-10-23,2026-10-23,Complete
+EMP-465,7,Access revocation coordination,IT,2026-10-23,2026-10-23,Complete
+EMP-465,8,Final clearance (dues & settlement),Finance/HR,2026-10-23,2026-10-26,Complete
+EMP-465,9,Employee record updated,HR,2026-10-23,2026-10-27,Complete
+EMP-475,1,Resignation received,HR,2026-11-24,2026-10-25,Complete
+EMP-475,2,Resignation acknowledgement,HR,2026-11-24,2026-10-26,Complete
+EMP-475,3,Notice period tracking,HR,2026-11-24,2026-11-23,Complete
+EMP-475,4,Exit interview,HR,2026-11-24,2026-11-21,Overdue
+EMP-475,5,Knowledge transfer,Manager,2026-11-24,2026-11-22,Complete
+EMP-475,6,Company assets returned,IT/Admin,2026-11-24,2026-11-24,Complete
+EMP-475,7,Access revocation coordination,IT,2026-11-24,2026-11-24,Complete
+EMP-475,8,Final clearance (dues & settlement),Finance/HR,2026-11-24,2026-11-27,Complete
+EMP-475,9,Employee record updated,HR,2026-11-24,2026-11-28,Overdue
+EMP-488,1,Resignation received,HR,2026-11-18,2026-10-19,Complete
+EMP-488,2,Resignation acknowledgement,HR,2026-11-18,2026-10-20,Complete
+EMP-488,3,Notice period tracking,HR,2026-11-18,2026-11-17,Complete
+EMP-488,4,Exit interview,HR,2026-11-18,2026-11-15,Complete
+EMP-488,5,Knowledge transfer,Manager,2026-11-18,2026-11-16,Complete
+EMP-488,6,Company assets returned,IT/Admin,2026-11-18,2026-11-18,Complete
+EMP-488,7,Access revocation coordination,IT,2026-11-18,2026-11-18,Complete
+EMP-488,8,Final clearance (dues & settlement),Finance/HR,2026-11-18,2026-11-21,Complete
+EMP-488,9,Employee record updated,HR,2026-11-18,2026-11-22,Complete
